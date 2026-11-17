@@ -23,7 +23,7 @@ The tab you last used is remembered. Defaults below are what Stockbar uses until
 | **Last Updated** | When rates were last obtained, or "Last update failed" with the time of the last success. A refresh button beside it fetches rates now. |
 | **1 USD in …** rows | The rates behind converted totals, for GBP, EUR, JPY, your preferred currency and every currency you hold. |
 
-Rates refresh at most every five minutes. A failed update keeps the previous time.
+The caption says rates refresh at most every five minutes: that is the shortest gap between automatic fetches. In practice, rates from exchangerate-api.com are fetched at launch and then about once an hour, and with Folync's **Exchange rates** switch on they come from Folync and are checked every minute. A failed update keeps the previous time.
 
 ### Updates
 

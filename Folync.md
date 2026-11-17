@@ -40,7 +40,7 @@ While Folync is enabled you also get **Refresh Now**, **Use Local Portfolio…**
 
 ## Supplemental market data
 
-Folync can also supply market data. These switches are under **Supplemental market data** and need the Folync portfolio source to be active. Each category is independent:
+Folync can also supply market data. These switches are under **Supplemental market data**, shown while Folync is enabled. **Benchmark market data** and **Exchange rates** are checked with each minute's Folync check; the chart categories load when a chart needs them. Each category is independent:
 
 | Category | Replaces |
 |---|---|

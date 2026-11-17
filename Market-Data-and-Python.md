@@ -96,7 +96,7 @@ Details:
 - **Stockbar also refreshes when the Mac wakes** (3.5.0).
 - **One slow symbol no longer discards a whole batch**, and failed refreshes are shown (3.5.0).
 - **Failing symbols are retried at increasing intervals**, then paused (see below).
-- **Exchange rates** refresh at most every five minutes. A failed fetch is retried after five minutes, and the last-updated time is not reset by a failure.
+- **Exchange rates** come from exchangerate-api.com at launch and then about once an hour, never automatically more often than every five minutes (from Folync instead, every minute, if its **Exchange rates** switch is on). A failed fetch is retried after five minutes, and the last-updated time is not reset by a failure.
 - **Chart Data Collection** (**Settings → Refresh**, default 5 minutes) decides how often chart history and portfolio snapshots are recorded. A repeated unchanged price is recorded about once an hour.
 - Prices are cached in `~/Library/Caches/stockbar-cache/quote_cache.json`, bounded to match your refresh interval.
 

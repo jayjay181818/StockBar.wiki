@@ -43,7 +43,7 @@ The summary tile **Tracked Symbols** counts both and shows the split, for exampl
 Stockbar tracks each position in its own currency and converts to one currency for totals.
 
 - **Preferred Currency** is set in **Settings → General**. The choices are USD, GBP, EUR, JPY, CAD and AUD. The default is USD.
-- Exchange rates come from exchangerate-api.com (or from [Folync](Folync) if you switch that route on). They refresh at most every five minutes. **Settings → General → Exchange Rates** shows the rates and when they were last obtained.
+- Exchange rates come from exchangerate-api.com (or from [Folync](Folync) if you switch that route on). From exchangerate-api.com they are fetched at launch and then about once an hour; from Folync, every minute. **Settings → General → Exchange Rates** shows the rates and when they were last obtained.
 - If no live rate is available, a notice in Holdings says converted values are approximate, and conversions that would rely on a missing rate are shown as unavailable rather than guessed.
 - The **portfolio item** in the menu bar can use a different currency from the main window: see [Menu Bar](Menu-Bar#the-portfolio-item).
 

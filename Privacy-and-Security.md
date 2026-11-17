@@ -22,7 +22,7 @@ Folync supplemental data is cached in separate files in Application Support. A b
 | Connection | When | What is sent |
 |---|---|---|
 | **Market data** (Yahoo Finance through yfinance; FMP and Twelve Data if you configure them) | Each refresh | Ticker symbols, and your API key for FMP or Twelve Data |
-| **Exchange rates** (exchangerate-api.com) | At most every five minutes | A request for rates; nothing about you |
+| **Exchange rates** (exchangerate-api.com) | At launch, then about once an hour; not used while Folync's **Exchange rates** switch is on | A request for rates; nothing about you |
 | **Trading 212** | Only if you connect it | Read-only API requests with your key |
 | **Your Folync server** | Only if you connect it | Requests to the server you configured |
 | **Updates** (GitHub) | About once a day, and when you install | A request for one file, then the download. Nothing about you or your portfolio beyond what any web request shows (your IP address and the Stockbar version). System profiling is off. |

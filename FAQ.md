@@ -64,7 +64,7 @@ Short answers, with links to the page that has the detail.
 
 **Which currencies can I display in?** USD, GBP, EUR, JPY, CAD and AUD (**Settings → General → Preferred Currency**). Holdings keep their own currencies.
 
-**How do exchange rates update?** Automatically, at most every five minutes, from exchangerate-api.com, or from Folync if that route is enabled. A failed update does not reset the last-updated time.
+**How do exchange rates update?** Automatically. From exchangerate-api.com, Stockbar fetches rates at launch and then about once an hour, retries a failed fetch after five minutes, and never fetches automatically more often than every five minutes. With Folync's **Exchange rates** switch on, rates come from [Folync](Folync) instead and are checked every minute. A failed update does not reset the last-updated time.
 
 ## Menu bar
 
