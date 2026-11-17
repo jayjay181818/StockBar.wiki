@@ -1,1 +1,83 @@
-Welcome to the StockBar wiki!
+# Stockbar
+
+**Your portfolio, live in the macOS menu bar.**
+
+Stockbar is a native macOS app that shows your portfolio total and individual stock prices in the menu bar, with a main window for holdings, charts, risk and allocation analysis, price alerts, backups and settings. It runs on macOS 15.4 or later. It is written in Swift 6 (SwiftUI and AppKit), stores its data locally in Core Data, fetches market data through a bundled Python helper, and updates itself with Sparkle.
+
+![Stockbar's Overview screen: total value, today's and one-month change, a portfolio value chart, a summary and the selected position](https://raw.githubusercontent.com/jayjay181818/StockBar/main/Docs/images/overview.jpg)
+
+*Overview, showing a fictional demo portfolio.*
+
+**This wiki describes Stockbar 3.8.0.** Where a page describes behaviour that changed in 3.8.0, it says so.
+
+## Who it is for
+
+- **People who hold shares and want to see them at a glance.** Enter your holdings by hand, or link a read-only [Trading 212](Trading-212) account, or use a self-hosted [Folync](Folync) instance as the source.
+- **People with UK listings.** Pence (GBX) are handled once, at the point the price arrives. See [Getting Started](Getting-Started#uk-stocks-and-pence).
+- **People who care where their data goes.** Nothing leaves your Mac except the ticker symbols sent to market-data providers and the update check. See [Privacy and Security](Privacy-and-Security).
+- **Developers** who want to read, build or contribute. The developer pages start at [Architecture](Architecture).
+
+## Where to start
+
+| If you want to... | Read |
+|---|---|
+| Install Stockbar | [Installation](Installation) |
+| Add your first holdings | [Getting Started](Getting-Started) |
+| Understand the menu bar items and popovers | [Menu Bar](Menu-Bar) |
+| Find your way around the main window | [Main Window](Main-Window) |
+| Fix something that has stopped working | [Troubleshooting](Troubleshooting) and [FAQ](FAQ) |
+
+## Map of the wiki
+
+**Using Stockbar**
+
+| Page | What it covers |
+|---|---|
+| [Installation](Installation) | Download, first launch, Open Anyway, Python setup, building from source |
+| [Getting Started](Getting-Started) | First holdings, symbol formats, watchlist, currencies |
+| [Menu Bar](Menu-Bar) | The portfolio item, stock items, popovers, visibility |
+| [Main Window](Main-Window) | Every sidebar section, the View menu and keyboard shortcuts |
+| [Portfolio and Holdings](Portfolio-and-Holdings) | The Holdings table, editing, sources that coexist |
+| [Alerts](Alerts) | Price alerts and notifications |
+| [Charts and Analytics](Charts-and-Analytics) | Performance, Risk and Allocation |
+| [Trading 212](Trading-212) | Read-only broker sync |
+| [Folync](Folync) | A self-hosted portfolio source |
+| [Market Data and Python](Market-Data-and-Python) | Providers, API keys, Python setup, refresh behaviour |
+| [Settings Reference](Settings-Reference) | Every setting, its default and what it does |
+| [Updates and Channels](Updates-and-Channels) | Stable, Testing and Experimental |
+| [Backups, Export and Import](Backups-Export-and-Import) | Daily backups, moving to another Mac |
+| [Privacy and Security](Privacy-and-Security) | What is stored, what is sent, how it is protected |
+| [Troubleshooting](Troubleshooting) | Symptoms and fixes |
+| [FAQ](FAQ) | Short answers |
+| [Release History](Release-History) | One paragraph per version |
+
+**For developers**
+
+| Page | What it covers |
+|---|---|
+| [Architecture](Architecture) | Components, data flow, source ownership |
+| [Development](Development) | Commands, tests, isolation rules, the acceptance harness |
+| [Branches and Releases](Branches-and-Releases) | `testing`, `main`, `experimental`, how builds are made |
+| [Performance and Benchmarks](Performance-and-Benchmarks) | The benchmark scripts and the experimental log |
+
+## What is new in 3.8.0
+
+3.8.0 is a release about memory and processor use, plus a new update channel.
+
+- **Less idle memory.** About 20% lower in the project's benchmark.
+- **Faster history loading at launch.**
+- **About half the processor time in each price refresh.**
+- **Quit Python Helper When Idle** is now on by default. The idle helper quits after 90 seconds; with the switch off it is kept for 15 minutes.
+- **Roll Digits When Figures Change**, a new switch.
+- **An Experimental update channel.**
+- **A fix** for popover chart lines doubling back across a gap in time.
+
+The figures come from benchmarks on made-up data, not from real portfolios. See [Release History](Release-History) and [Performance and Benchmarks](Performance-and-Benchmarks).
+
+## Links
+
+- [Latest release](https://github.com/jayjay181818/StockBar/releases/latest) and [all releases](https://github.com/jayjay181818/StockBar/releases)
+- [Issues](https://github.com/jayjay181818/StockBar/issues)
+- [Source repository](https://github.com/jayjay181818/StockBar)
+- [Documents in the repository](https://github.com/jayjay181818/StockBar/tree/main/Docs), which this wiki is written from. If you find the wiki, the documents and the app disagreeing, please [open an issue](https://github.com/jayjay181818/StockBar/issues).
+- [Security policy](https://github.com/jayjay181818/StockBar/blob/main/SECURITY.md)
