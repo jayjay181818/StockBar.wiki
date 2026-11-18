@@ -6,6 +6,10 @@ For how releases are made, see [Branches and Releases](Branches-and-Releases). F
 
 ## 3.x
 
+### Version 3.8.1 (2026-11-18): P&L against net deposits
+
+With Folync as the portfolio source, total P&L in the portfolio popover and the Overview is measured by default against net deposits, the money paid in less the money taken out, which is the figure Folync shows as "What if not investing". **Settings → General → Measure P&L Against** offers **Cost of Current Holdings** for the old figure. Local and Trading 212 portfolios are not affected. "Updated" shows when a cached price was fetched rather than when Stockbar received it, and price alerts save their last checked prices once per refresh. [Release notes](https://github.com/jayjay181818/StockBar/blob/main/Changelogs/release_notes_v3.8.1.md).
+
 ### Version 3.8.0 (2026-11-17)
 
 Less memory and less processor time, plus a new update channel. In the project's benchmark, on one Mac with a made-up portfolio and live price providers turned off, idle memory was about 20% lower (95.8 MB against 119.9 MB in 3.7.0) and launch to history loaded took 0.63 s against 1.20 s, with a launch that used about 29% less processor time. Price refreshes apply all their quotes together, which in a separate measurement halved the processor time of four refreshes (3.4 s against 6.8 s) while the processor woke about a third more often. **Quit Python Helper When Idle** is now on by default (the idle helper quits after 90 seconds; turned off, it is kept for 15 minutes), **Roll Digits When Figures Change** is a new switch, and **Settings → General → Updates** gains an **Experimental** channel. The popover charts no longer draw their line doubling back across a gap in time. Release builds no longer carry test-coverage counters. [Release notes](https://github.com/jayjay181818/StockBar/blob/main/Changelogs/release_notes_v3.8.0.md).

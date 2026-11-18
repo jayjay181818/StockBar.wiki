@@ -36,6 +36,7 @@ Each alert is a row showing its symbol, condition and threshold, and when it las
 
 - **At most one notification every 15 minutes per alert.** Each alert has a 15-minute cooldown after it triggers.
 - Stockbar checks alerts as new prices arrive, so how often they are checked follows your [refresh interval](Settings-Reference#refresh).
+- Stockbar remembers the last price it checked for each alerted symbol, across launches. A level crossed while Stockbar was closed fires once, and one that already fired does not fire again at every start. Since 3.8.1 it saves that record once per refresh, and only when a price changed.
 - The row shows **Triggered** and a relative time, or **Condition met** if notifications are turned off.
 
 ## Notifications

@@ -36,6 +36,7 @@ While Folync is enabled you also get **Refresh Now**, **Use Local Portfolio…**
 - Checks are conditional (ETag), so an unchanged portfolio costs very little.
 - If Folync is offline, Stockbar **keeps the last valid snapshot visible** and shows the problem rather than a zero. Stale, dirty, rebuilding and unavailable states are all reported.
 - After repeated authorisation failures or rate limiting, Stockbar backs off instead of retrying every minute.
+- **Net deposits** (3.8.1) are read from Folync's portfolio history at launch and then at most every five minutes, whatever the supplemental switches below say. Total P&L is measured against them by default; **Refresh Now** reads them at once. See [Menu Bar](Menu-Bar#total-pl).
 - Under **Settings → Refresh**, the intervals apply to watchlist symbols and stored chart history while Folync is active; Folync holdings themselves update every minute.
 
 ## Supplemental market data

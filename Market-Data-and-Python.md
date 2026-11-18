@@ -98,7 +98,7 @@ Details:
 - **Failing symbols are retried at increasing intervals**, then paused (see below).
 - **Exchange rates** come from exchangerate-api.com at launch and then about once an hour, never automatically more often than every five minutes (from Folync instead, every minute, if its **Exchange rates** switch is on). A failed fetch is retried after five minutes, and the last-updated time is not reset by a failure.
 - **Chart Data Collection** (**Settings → Refresh**, default 5 minutes) decides how often chart history and portfolio snapshots are recorded. A repeated unchanged price is recorded about once an hour.
-- Prices are cached in `~/Library/Caches/stockbar-cache/quote_cache.json`, bounded to match your refresh interval.
+- Prices are cached in `~/Library/Caches/stockbar-cache/quote_cache.json`, bounded to match your refresh interval. Each cached price keeps the time it was fetched, and since 3.8.1 Stockbar uses that time for **Updated** and for the history point it records, so a price served from the cache no longer shows as "just now".
 
 ### When a symbol keeps failing
 

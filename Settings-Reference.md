@@ -13,6 +13,7 @@ The tab you last used is remembered. Defaults below are what Stockbar uses until
 | Setting | Choices | Default | What it does |
 |---|---|---|---|
 | **Preferred Currency** | USD, GBP, EUR, JPY, CAD, AUD | USD | The currency totals are converted to. Positions keep their own currencies. |
+| **Measure P&L Against** | Net Deposits, Cost of Current Holdings | Net Deposits (new in 3.8.1) | What total P&L in the portfolio popover and the Overview is measured against. Net deposits are the money you paid in less what you took out, as [Folync](Folync) reports them; where they are not available, P&L is measured against the cost of current holdings. See [Menu Bar](Menu-Bar#total-pl). |
 | **Color Coding** | On / off | On | Green for gains and red for losses in the menu bar. Unchanged values stay neutral. |
 | **Market Indicators** | On / off | Off | Shows pre-market, after-hours and closed-market indicators. |
 
@@ -162,6 +163,7 @@ These are the keys Stockbar stores in its defaults domain (`com.stockbar`). Do n
 | Setting | Key |
 |---|---|
 | Preferred Currency | `preferredCurrency` |
+| Measure P&L Against | `portfolioGainBasis` |
 | Color Coding | `showColorCoding` |
 | Market Indicators | `showMarketIndicators` |
 | Update Channel | `updates.channel` |

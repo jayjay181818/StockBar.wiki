@@ -24,9 +24,19 @@ A **Preview** row shows the item exactly as it will appear in the menu bar. A ch
 Click the item for a popover with:
 
 - A chart with three ranges: **Today**, **1 Week** and **1 Month**. Hover over the chart to read the value at any point.
-- The market value, the total and period profit and loss, and the cost basis. The period line reads **Today's P&L** on the day range and "<range> Value Change" on the others. The position count and currency are shown under **Portfolio**.
+- The market value, the total and period profit and loss, and what the total is measured against: **Net Deposits** or **Cost Basis**, with its amount (see [Total P&L](#total-pl) below). The period line reads **Today's P&L** on the day range and "<range> Value Change" on the others. The position count and currency are shown under **Portfolio**.
 - When the portfolio source is [Folync](Folync), a **Folync day reference** note.
 - A footer with the time of the last update (click it to refresh now) and three buttons: open the Stockbar window, open Settings, and quit.
+
+#### Total P&L
+
+*New in 3.8.1.* With [Folync](Folync) as the portfolio source, total P&L is measured by default against **net deposits**: the money you paid in less what you took out, as Folync reports it. It is the figure Folync's web dashboard shows as "What if not investing". The portfolio value it is measured from includes cash, so sales, dividends, interest and fees all count.
+
+- To measure against the cost of the shares you hold, as before 3.8.1, choose **Cost of Current Holdings** in **Settings → General → Measure P&L Against**.
+- A local or Trading 212 portfolio is measured against cost basis. So is a Folync portfolio when Folync cannot give net deposits, for example when its history cannot be read for fifteen minutes. The popover then says **Cost Basis**.
+- Net deposits are read at launch and then at most every five minutes. A new deposit can count as gain for up to about ten minutes; **Refresh Now** in Stockbar's Folync settings reads it at once.
+- No percentage is shown when net deposits are zero or negative.
+- The menu bar item, which shows the day's change, and the per-stock popovers are not affected.
 
 The **Today** chart values your current holdings across the last 24 hours using the stored price history and live samples. It skips timestamps with low coverage and requests missing history in the background when coverage is thin.
 
