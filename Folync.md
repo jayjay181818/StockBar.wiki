@@ -37,6 +37,7 @@ While Folync is enabled you also get **Refresh Now**, **Use Local Portfolio…**
 - If Folync is offline, Stockbar **keeps the last valid snapshot visible** and shows the problem rather than a zero. Stale, dirty, rebuilding and unavailable states are all reported.
 - After repeated authorisation failures or rate limiting, Stockbar backs off instead of retrying every minute.
 - **Net deposits** (3.8.1) are read from Folync's portfolio history at launch and then at most every five minutes, whatever the supplemental switches below say. Total P&L is measured against them by default; **Refresh Now** reads them at once. See [Menu Bar](Menu-Bar#total-pl).
+- **Portfolio charts** (3.8.2): the popover and the Overview draw the history saved from Folync's last answer at once, then ask Folync for a newer one with a conditional request. If Folync doesn't answer, the saved chart stays up marked as a stale cache, and a range with nothing saved says **Couldn't reach Folync**. The log gets one line when a range starts failing, with the reason (such as `timeout` or `http-503`), and one when it answers again.
 - Under **Settings → Refresh**, the intervals apply to watchlist symbols and stored chart history while Folync is active; Folync holdings themselves update every minute.
 
 ## Supplemental market data

@@ -6,6 +6,10 @@ For how releases are made, see [Branches and Releases](Branches-and-Releases). F
 
 ## 3.x
 
+### Version 3.8.2 (2026-11-18): Folync chart without the wait
+
+With Folync as the portfolio source, the portfolio popover and the Overview draw the chart saved from Folync's last answer for that period at once, marked **Checking Folync**, then update when Folync replies. A saved chart is used only if Folync answered or confirmed it within the last day, and the 1 Week and 1 Month value change waits for Folync. When Folync doesn't answer, a saved chart stays up marked as a stale cache; a period with nothing saved says **Couldn't reach Folync** instead of asking for more stored history, and the log records why each request failed. [Release notes](https://github.com/jayjay181818/StockBar/blob/main/Changelogs/release_notes_v3.8.2.md).
+
 ### Version 3.8.1 (2026-11-18): P&L against net deposits
 
 With Folync as the portfolio source, total P&L in the portfolio popover and the Overview is measured by default against net deposits, the money paid in less the money taken out, which is the figure Folync shows as "What if not investing". **Settings → General → Measure P&L Against** offers **Cost of Current Holdings** for the old figure. Local and Trading 212 portfolios are not affected. "Updated" shows when a cached price was fetched rather than when Stockbar received it, and price alerts save their last checked prices once per refresh. [Release notes](https://github.com/jayjay181818/StockBar/blob/main/Changelogs/release_notes_v3.8.1.md).

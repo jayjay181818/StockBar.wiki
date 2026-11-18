@@ -8,7 +8,7 @@ Stockbar is a native macOS app that shows your portfolio total and individual st
 
 *Overview, showing a fictional demo portfolio.*
 
-**This wiki describes Stockbar 3.8.1.** Where a page describes behaviour that changed in 3.8.0 or 3.8.1, it says so.
+**This wiki describes Stockbar 3.8.2.** Where a page describes behaviour that changed in 3.8.0, 3.8.1 or 3.8.2, it says so.
 
 ## Who it is for
 
@@ -60,7 +60,12 @@ Stockbar is a native macOS app that shows your portfolio total and individual st
 | [Branches and Releases](Branches-and-Releases) | `testing`, `main`, `experimental`, how builds are made |
 | [Performance and Benchmarks](Performance-and-Benchmarks) | The benchmark scripts and the experimental log |
 
-## What is new in 3.8.1
+## What is new in 3.8.2
+
+- **The Folync portfolio chart appears at once.** The portfolio popover and the Overview draw the history saved from Folync's last answer straight away, marked **Checking Folync**, and update when Folync replies. See [Menu Bar](Menu-Bar#the-portfolio-popover).
+- **"Couldn't reach Folync".** When Folync doesn't answer, a period with nothing saved says so instead of asking for more stored history, and the log records why. See [Troubleshooting](Troubleshooting#the-portfolio-chart-says-couldnt-reach-folync).
+
+## What was new in 3.8.1
 
 - **Total P&L against net deposits.** With [Folync](Folync) as the portfolio source, total P&L in the portfolio popover and the Overview is measured by default against the money you paid in less what you took out. That is the figure Folync shows as "What if not investing". **Settings → General → Measure P&L Against** switches back to the cost of the shares you hold. See [Menu Bar](Menu-Bar#total-pl).
 - **"Updated" shows when a price was fetched**, not when Stockbar received it from the helper's cache.

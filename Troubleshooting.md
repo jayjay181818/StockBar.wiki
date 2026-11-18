@@ -11,6 +11,7 @@ Find your symptom, then follow the fix. When in doubt, open **Diagnostics** (sid
 | Item missing from the menu bar | [A menu bar item is missing](#a-menu-bar-item-is-missing) |
 | Updates | [An update will not install](#an-update-will-not-install) |
 | Keychain | [Folync says "Waiting for Keychain access"](#folync-says-waiting-for-keychain-access) |
+| Portfolio chart says "Couldn't reach Folync" | [The portfolio chart says "Couldn't reach Folync"](#the-portfolio-chart-says-couldnt-reach-folync) |
 | "—" or empty Risk or correlation | [A value shows "—"](#a-value-shows-) |
 
 ## Prices are not updating
@@ -61,6 +62,14 @@ Choose **Set Up Automatically**. It needs an internet connection and usually tak
 macOS asks before a rebuilt or re-signed app reads its saved Keychain items. Until you answer, Stockbar cannot read the Folync token or API keys: Folync shows **Waiting for Keychain access**, the token field shows **Checking Keychain…**, exchange rates do not refresh and Allocation stays empty.
 
 Choose **Always Allow** in the Keychain prompt. Everything recovers within a minute. This happens once after every update, because each released build has a new signature. See [Updates and Channels](Updates-and-Channels#keychain-prompt-after-an-update).
+
+## The portfolio chart says "Couldn't reach Folync"
+
+*3.8.2 and later.* Folync didn't answer the chart's request, and no chart for that range has been saved on this Mac yet. A range that has been saved keeps its chart, marked **Folync · stale cache**, and the Overview's period change says **No current history from Folync**.
+
+1. **Check the machine Folync runs on.** If it is out of memory or not responding, restart Folync or the machine.
+2. **Open the range again.** Once Folync answers, the range is saved and from then on shows at once.
+3. **Read the log** in **Diagnostics**. It has one line when a range starts failing, with the reason: `timeout`, `offline` or `unreachable` mean no answer arrived; `http-502`, `http-503` or `http-504` mean the server in front of Folync couldn't reach it. Any other error, or data Stockbar can't use, is reported as "Folync portfolio history is unavailable for this period" instead.
 
 ## Trading 212
 

@@ -24,6 +24,8 @@ A **Preview** row shows the item exactly as it will appear in the menu bar. A ch
 Click the item for a popover with:
 
 - A chart with three ranges: **Today**, **1 Week** and **1 Month**. Hover over the chart to read the value at any point.
+- *New in 3.8.2.* With [Folync](Folync), the chart first shows the history saved from Folync's last answer for that range, marked **Checking Folync**, and updates when Folync replies. Each range is saved the first time it loads, and a saved chart is used only if Folync answered or confirmed it in the last day. On **1 Week** and **1 Month** the value change shows "-" until Folync replies; **Today's P&L** uses Folync's daily figure as before.
+- If Folync doesn't answer, a saved chart stays up marked **Folync · stale cache**; a range with nothing saved says **Couldn't reach Folync**. See [Troubleshooting](Troubleshooting#the-portfolio-chart-says-couldnt-reach-folync).
 - The market value, the total and period profit and loss, and what the total is measured against: **Net Deposits** or **Cost Basis**, with its amount (see [Total P&L](#total-pl) below). The period line reads **Today's P&L** on the day range and "<range> Value Change" on the others. The position count and currency are shown under **Portfolio**.
 - When the portfolio source is [Folync](Folync), a **Folync day reference** note.
 - A footer with the time of the last update (click it to refresh now) and three buttons: open the Stockbar window, open Settings, and quit.
