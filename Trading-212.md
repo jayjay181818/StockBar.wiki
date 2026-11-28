@@ -4,6 +4,9 @@ Stockbar can read your [Trading 212](https://www.trading212.com) positions and s
 
 Everything is in **Settings → Connections → Broker / Portfolio Provider**. Trading 212 works without Stockbar's Python environment.
 
+
+A cash-only account can supply the portfolio total from its account summary when you have no separate local holdings. Allocation includes that cash. If you also hold positions outside the account, Stockbar keeps their valuations separate.
+
 ## Safety first
 
 - **Read-only.** Stockbar asks only for account data, and never needs order execution. When you create your API key at Trading 212, do not enable **Orders - Execute**.

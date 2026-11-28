@@ -21,14 +21,12 @@ A **Preview** row shows the item exactly as it will appear in the menu bar. A ch
 
 ### The portfolio popover
 
-Click the item for a popover with:
+Select **Today**, **1 week** or **1 month** to see the total change and a chart for that period. Hover over the chart to read a point. For partial Folync history the headline gives the dates actually covered.
 
-- A chart with three ranges: **Today**, **1 Week** and **1 Month**. Hover over the chart to read the value at any point.
-- *New in 3.8.2.* With [Folync](Folync), the chart first shows the history saved from Folync's last answer for that range, marked **Checking Folync**, and updates when Folync replies. Each range is saved the first time it loads, and a saved chart is used only if Folync answered or confirmed it in the last day. On **1 Week** and **1 Month** the value change shows "-" until Folync replies; **Today's P&L** uses Folync's daily figure as before.
-- If Folync doesn't answer, a saved chart stays up marked **Folync · stale cache**; a range with nothing saved says **Couldn't reach Folync**. See [Troubleshooting](Troubleshooting#the-portfolio-chart-says-couldnt-reach-folync).
-- The market value, the total and period profit and loss, and what the total is measured against: **Net Deposits** or **Cost Basis**, with its amount (see [Total P&L](#total-pl) below). The period line reads **Today's P&L** on the day range and "<range> Value Change" on the others. The position count and currency are shown under **Portfolio**.
-- When the portfolio source is [Folync](Folync), a **Folync day reference** note.
-- A footer with the time of the last update (click it to refresh now) and three buttons: open the Stockbar window, open Settings, and quit.
+- Movers are ranked by each holding’s change over the selected period. A dash indicates insufficient history. The list fits as many holdings as the screen allows, then scrolls.
+- A Folync chart can draw saved data while checking the server. When you return to a period confirmed within the last minute, it can reuse that answer. A manual refresh still checks Folync. If the server is unreachable, the chart labels saved figures as stale or explains that nothing is saved for the period.
+- **Next up** shows up to three upcoming earnings or dividend dates from saved data.
+- The summary shows total return and its basis. The footer shows the last update and offers refresh, open Stockbar, Settings and Quit.
 
 #### Total P&L
 

@@ -82,6 +82,7 @@ See [Menu Bar](Menu-Bar) for what each of these looks like.
 | Setting | Choices | Default | What it does |
 |---|---|---|---|
 | **Theme** | **System**, **Light**, **Dark** | **System** | Applies to the Stockbar window and menu bar popovers. |
+| **Show company logos** | On or off | Off | Looks up visible ticker symbols with Financial Modeling Prep for Holdings and stock popovers. |
 
 ## Connections
 
@@ -93,6 +94,8 @@ See [Menu Bar](Menu-Bar) for what each of these looks like.
 | **Fetch Priority** | Order in which historical data sources are tried. **Edit Order**, drag, **Done**. Default: Yahoo Finance (yfinance), Financial Modeling Prep, Twelve Data | [Market Data and Python](Market-Data-and-Python#priority-and-fallback) |
 
 The Trading 212 section is inactive while Folync is the authoritative source.
+
+The **Income**, **Trades** and **Activity** switches control which Folync pages can request their records.
 
 ## Refresh
 
@@ -141,6 +144,10 @@ Stockbar backs up your holdings once a day. Keychain credentials are not include
 | **Stockbar's Python environment** | **Set Up** to create it, **Rebuild** to reinstall the pinned packages. |
 
 See [Market Data and Python](Market-Data-and-Python#stockbars-python-environment).
+
+### Earnings Figures
+
+Choose how Calendar displays past earnings per share for a holding. Leave the figures as given, choose a currency label, or hide them.
 
 ### Memory
 

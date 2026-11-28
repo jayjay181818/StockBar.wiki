@@ -4,14 +4,13 @@ The main window holds everything except the menu bar items. Open it from the Doc
 
 ## The sidebar
 
-The sidebar groups every screen. Use the arrow keys to move through it.
+Use the arrow keys to move through the floating sidebar. Hide or show it with **View → Hide Sidebar** (⌃⌘S).
 
 | Group | Screens |
 |---|---|
-| **Portfolio** | **Overview**, **Holdings**, **Alerts** |
-| **Analysis** | **Performance**, **Risk**, **Allocation** |
-| **Maintenance** | **Backups**, **Data Health**, **Diagnostics** |
-| (ungrouped) | **Settings** |
+| **Portfolio** | Overview, Holdings, Activity, Alerts |
+| **Analysis** | Charts, Income, Calendar, Trades, Risk, Allocation |
+| **System** | Data Health, Backups, Diagnostics, Settings |
 
 **The sidebar footer** is visible from every screen. It shows where your portfolio comes from (**Local portfolio**, **Trading 212** or **Folync portfolio**), when prices last updated, and a refresh button (⌘R). The button asks for an immediate update and spins while it runs. Prices fetched very recently may be reused.
 
@@ -20,12 +19,12 @@ The sidebar groups every screen. Use the arrow keys to move through it.
 A summary of the whole portfolio.
 
 - **Total value** in your preferred currency, with today's change and the change over the selected period.
-- A **portfolio value chart** with a range switch of **1D**, **1W** and **1M**. Hover over the chart to read any point.
+- A **portfolio value chart** with a range switch of **1D**, **1W**, **1M**, **3M**, **1Y** and **All**. Hover over the chart to read any point.
 - A **Summary** with **Portfolio value**, **Unrealised P&L**, **Cost basis**, **Positions** and, when the source reports it, **Cash**. When total P&L is measured against net deposits (3.8.1, [Folync](Folync) only), it also shows **Total P&L** and **Net deposits**. See [Menu Bar](Menu-Bar#total-pl).
 - **Selected Position**: choose a holding to see its **Market value**, **Units**, **Price**, **Average cost**, **Today** and **Total P&L**. Total P&L is the unrealised gain or loss against average cost; sales and dividends are not included.
 - **Open Holdings** and **View data health** shortcuts.
 
-When Folync is the portfolio source, the page says it is a read-only summary from Folync.
+With Folync, Overview can show net deposits, unrealised gains, realised gains and income, interest and fees. **Next up** shows up to three dividend or earnings dates in the next 14 days from saved calendar data.
 
 ## Holdings
 
@@ -35,9 +34,19 @@ The positions table, with search, summary tiles and an **Edit** mode. See [Portf
 
 Price alerts and their notifications. See [Alerts](Alerts).
 
-## Performance
+## Activity and Trades
 
-Portfolio value, portfolio gains or one stock over preset or custom ranges, as a line or candlestick chart, with indicators, comparison, metrics and export. See [Charts and Analytics](Charts-and-Analytics#performance).
+With a Folync portfolio, **Activity** lists transactions by month. Use the Trades, Dividends, Interest and Cash switches together to choose which kinds appear. **Trades** shows open and closed positions and their results. Both pages are read-only.
+
+## Income and Calendar
+
+**Income** shows dividend history and outlook. Folync supplies its own figures. For local and Trading 212 portfolios, Stockbar estimates income using Yahoo dividends and the units held today.
+
+**Calendar** shows upcoming and past dividends and earnings. Open **Past → Earnings** for reported and expected earnings per share where available. Opening or refreshing Calendar sends held ticker symbols to Yahoo for earnings dates across all portfolio sources. [Privacy details](Privacy-and-Security#what-is-sent-over-the-network)
+
+## Charts
+
+Portfolio value, portfolio gains or one stock over preset or custom ranges, as a line or candlestick chart, with indicators, comparison, metrics and export. See [Charts and Analytics](Charts-and-Analytics#charts).
 
 ## Risk
 
@@ -73,19 +82,19 @@ Six tabs: **General**, **Menu Bar**, **Appearance**, **Connections**, **Refresh*
 
 ### View menu
 
-The **View** menu lists every screen except Settings and gives the first nine a number shortcut. **The numbers follow the order of the View menu, which differs from the order in the sidebar** (Alerts is sixth, not third):
+The numbered shortcuts follow sidebar order. Allocation, Data Health, Backups and Diagnostics are available from the sidebar and View menu.
 
 | Shortcut | Screen |
 |---|---|
 | ⌘1 | Overview |
 | ⌘2 | Holdings |
-| ⌘3 | Performance |
-| ⌘4 | Risk |
-| ⌘5 | Allocation |
-| ⌘6 | Alerts |
-| ⌘7 | Backups |
-| ⌘8 | Data Health |
-| ⌘9 | Diagnostics |
+| ⌘3 | Activity |
+| ⌘4 | Alerts |
+| ⌘5 | Charts |
+| ⌘6 | Income |
+| ⌘7 | Calendar |
+| ⌘8 | Trades |
+| ⌘9 | Risk |
 
 ### Other shortcuts
 

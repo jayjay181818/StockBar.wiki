@@ -2,7 +2,7 @@
 
 Alerts tell you when a price reaches a level you care about. They are delivered as macOS notifications.
 
-Open **Alerts** in the sidebar (⌘6). Alerts work for every holding and watchlist symbol, including those priced by [Folync](Folync) or [Trading 212](Trading-212).
+Open **Alerts** in the sidebar (⌘4). Alerts work for every holding and watchlist symbol, including those priced by [Folync](Folync) or [Trading 212](Trading-212).
 
 ## Add an alert
 

@@ -9,7 +9,7 @@ At the top are three summary tiles:
 | Tile | Shows |
 |---|---|
 | **Net Value** | The value of the portfolio. |
-| **Total Net Gains** | The total gain or loss. |
+| **Total gains** | The total gain or loss. |
 | **Tracked Symbols** | How many symbols Stockbar tracks, split into held and watchlist, for example "9 held · 2 watchlist". |
 
 Summary figures carry currency symbols and thousands separators. When USD is not your display currency, the USD equivalent is added in brackets, for example `£10,000.00 ($12,700.00)`.
@@ -24,10 +24,11 @@ Below the tiles, a search box filters the table by ticker, display name or compa
 | **Price** | The latest display price. |
 | **Value** | Price multiplied by units. A watchlist symbol shows "—". |
 | **Today** | Profit or loss compared with the previous close. |
-| **Total P&L** | Profit or loss compared with your average cost (after pence are normalised). |
+| **Total gain** | Gain or loss on the holding, in the selected display format. |
+| **Weight** | The holding’s share of portfolio value. Folync supplies the weight for its holdings. |
 | **Menu Bar** | A switch that gives the symbol its own [menu bar item](Menu-Bar#stock-items). |
 
-Click a column header to sort. Click a value in **Today** or **Total P&L** to switch that column between an amount and a percentage. Amounts are signed and formatted, for example `+$12,345.67`. Until you sort, the table and the menu bar follow your saved order.
+Click a column header to sort. Choose **Amounts** or **Percent** above the table to change both gain columns. To put a logo beside the instrument, turn on **Settings → Appearance → Show company logos**. Amounts are signed and formatted, for example `+$12,345.67`. Until you sort, the table and the menu bar follow your saved order.
 
 If live exchange rates are unavailable, a notice says that converted values are approximate.
 

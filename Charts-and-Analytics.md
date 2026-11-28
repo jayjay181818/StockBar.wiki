@@ -1,6 +1,6 @@
 # Charts and Analytics
 
-The **Analysis** group in the sidebar has three screens: **Performance**, **Risk** and **Allocation**. They are built from stored history, so they get richer the longer Stockbar runs. History accumulates at the rate set by **Settings → Refresh → Chart Data Collection** and is backfilled where providers allow.
+**Charts**, **Risk** and **Allocation** are in the Analysis group alongside Income, Calendar and Trades. Price and valuation history accumulate while Stockbar runs, with backfill where providers allow.
 
 ## Where the data comes from
 
@@ -9,9 +9,9 @@ The **Analysis** group in the sidebar has three screens: **Performance**, **Risk
 - **Backfill.** Missing history is requested from the market-data providers ([Market Data and Python](Market-Data-and-Python)) or, when you have switched that route on, from [Folync](Folync). A series comes from one source or the other: **Folync and local points are never spliced into one series**.
 - **Weekly thinning.** About once a week Stockbar saves a copy of the database and thins old history, so the database does not grow without limit (3.5.0 notes: price rows older than 31 days to one per symbol per day, portfolio snapshots older than 90 days to one per day).
 
-## Performance
+## Charts
 
-**Performance** shows one chart at a time.
+**Charts** shows one chart at a time.
 
 **What to chart.** The **Chart** picker offers **Portfolio Value**, **Portfolio Gains** and each of your symbols.
 
@@ -49,13 +49,7 @@ The export panel can filter points by value threshold or date range, select poin
 
 **Risk** works from stored portfolio history. Choose **1 Month**, **3 Months**, **6 Months**, **1 Year** or **All Time**, and **Recalculate** if you want to.
 
-| Card | What it shows |
-|---|---|
-| **Value at Risk Distribution** | Potential losses at **95% Confidence** ("1 in 20 days") and **99% Confidence** ("1 in 100 days"). |
-| **Risk-Adjusted Performance** | **Sharpe Ratio** (excess return per unit of total risk) and **Sortino Ratio** (excess return per unit of downside risk). |
-| **Maximum Drawdown Analysis** | The largest peak-to-trough fall and how many trading days it took from peak to lowest point. Recovery time is not included. |
-| **Significant Drawdown Periods** | The larger falls, each with its length. |
-| **Calculation Details** | The date, range, what the figures are based on, the risk-free rate and the method. |
+The summary shows volatility, Sharpe and Sortino ratios and the worst fall from a peak. The drawdown chart marks the lowest point. Peak-to-low duration is measured in calendar days. The page also gives 95% and 99% value at risk, significant falls and the calculation method.
 
 How the figures are made:
 
@@ -69,11 +63,11 @@ How the figures are made:
 
 **Allocation** has a range switch (**1 Month** to **All Time**) and four parts.
 
-- **Sector Allocation.** A chart and list of how your portfolio divides by sector. Holdings with no known sector appear as **Unclassified** and are left out of the diversification score.
+- **Portfolio allocation.** Group the donut and its list by sector, holding or currency. When the source supplies cash and the values reconcile, cash is included. Holdings with no known sector appear as **Unclassified** and are left out of the diversification score.
 - **Diversification Analysis.** A **Diversification Score** out of 100, **Concentration Risk** and recommendations. When too much of the portfolio is unclassified, the screen says diversification is unavailable.
 - **Correlation Summary** and **Correlation Insights.** A correlation matrix built from stored prices, and the **Highest Correlations (Risk)** and **Lowest Correlations (Diversification)** pairs. It needs **at least 20 common trading days** for two or more holdings; a holding with too little shared history is left out and named.
 - **Performance Attribution.** Click **View Details** for the contribution of individual stocks and sectors, and a time-weighted return set against the money-weighted one. It counts holdings opened or closed in the period and says which days it measured, and shows **Return (excl. new money)**, **Starting Value**, **Ending Value** and **Net Cash Flow**.
 
-Allocation, attribution and risk convert every position to one currency with current exchange rates. Until every position can be valued that way (for example before the first rate refresh), Allocation shows **no sector data** rather than a mixed or estimated split. Benchmarks and watchlist symbols are excluded from Allocation. If you hold fewer than two stocks, the screen says it needs at least two for correlation and sector analysis.
+Allocation reports how many holdings it can value when prices or exchange rates are missing. Benchmarks and watchlist entries are excluded. The Cash row appears when shares can be calculated against the portfolio total; otherwise the shares cover holdings alone.
 
 If you are using [Folync](Folync), Allocation sector data can wait on Keychain access after an update: see [Troubleshooting](Troubleshooting#folync-says-waiting-for-keychain-access).

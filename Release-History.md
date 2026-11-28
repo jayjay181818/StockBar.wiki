@@ -6,6 +6,10 @@ For how releases are made, see [Branches and Releases](Branches-and-Releases). F
 
 ## 3.x
 
+### Version 3.9.0 (2026-11-28)
+
+The redesigned window adds Activity, Trades, Income and Calendar. The portfolio popover shows gains, losses and movers for the selected period and loads weekly and monthly Folync histories faster. Holdings adds weights, an amounts/percent switch and optional company logos. The new sidebar order also changes the numbered keyboard shortcuts. [Release notes](https://github.com/jayjay181818/StockBar/releases/tag/v3.9.0)
+
 ### Version 3.8.2 (2026-11-18): Folync chart without the wait
 
 With Folync as the portfolio source, the portfolio popover and the Overview draw the chart saved from Folync's last answer for that period at once, marked **Checking Folync**, then update when Folync replies. A saved chart is used only if Folync answered or confirmed it within the last day, and the 1 Week and 1 Month value change waits for Folync. When Folync doesn't answer, a saved chart stays up marked as a stale cache; a period with nothing saved says **Couldn't reach Folync** instead of asking for more stored history, and the log records why each request failed. [Release notes](https://github.com/jayjay181818/StockBar/blob/main/Changelogs/release_notes_v3.8.2.md).

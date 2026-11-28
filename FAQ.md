@@ -18,6 +18,12 @@ Short answers, with links to the page that has the detail.
 
 **Does Stockbar trade for me?** No. It never places trades. Trading 212 access is read-only. See [Trading 212](Trading-212).
 
+## Income and Calendar
+
+**Where do dividends come from?** With Folync, Income shows the records Folync supplies. For a local or Trading 212 portfolio, Income estimates dividends from Yahoo’s payment history and the units held today.
+
+**Why are some earnings figures missing a currency?** Yahoo supplies expected and reported earnings per share without naming the reporting currency. Choose a label for the holding in **Settings → Advanced → Earnings Figures** if you know its reporting currency.
+
 ## Installing and updating
 
 **macOS says it cannot verify Stockbar. How do I open it?** Move Stockbar to Applications, try to open it, then choose **Open Anyway** in **System Settings → Privacy & Security**. Once per Mac; updates do not ask again. See [Installation](Installation#open-anyway-in-privacy--security).
@@ -88,4 +94,4 @@ Short answers, with links to the page that has the detail.
 
 ## Network and privacy
 
-**What network connections does it make?** Market data (Yahoo Finance, plus FMP and Twelve Data if configured), exchange rates, Trading 212 and your Folync server only if you connect them, and updates from GitHub. See [Privacy and Security](Privacy-and-Security#what-is-sent-over-the-network).
+**What network connections does it make?** Stockbar requests market data, exchange rates and updates from GitHub, and contacts Trading 212 or Folync if you connect them. Opening Calendar sends holding symbols to Yahoo for earnings dates. Enabling company logos sends visible symbols to Financial Modeling Prep. See [Privacy and Security](Privacy-and-Security#what-is-sent-over-the-network).

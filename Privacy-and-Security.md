@@ -22,6 +22,9 @@ Folync supplemental data is cached in separate files in Application Support. A b
 | Connection | When | What is sent |
 |---|---|---|
 | **Market data** (Yahoo Finance through yfinance; FMP and Twelve Data if you configure them) | Each refresh | Ticker symbols, and your API key for FMP or Twelve Data |
+| **Calendar earnings** (Yahoo Finance) | When you open or refresh Calendar, including with a Folync portfolio | Held ticker symbols. Units and portfolio amounts stay on your Mac. |
+| **Dividend estimates** (Yahoo Finance) | When you open or refresh Income or Calendar for a local or Trading 212 portfolio | Held ticker symbols |
+| **Company logos** (Financial Modeling Prep) | When the optional logo setting is on and a symbol is shown in Holdings or a stock popover | Visible ticker symbols |
 | **Exchange rates** (exchangerate-api.com) | At launch, then about once an hour; not used while Folync's **Exchange rates** switch is on | A request for rates; nothing about you |
 | **Trading 212** | Only if you connect it | Read-only API requests with your key |
 | **Your Folync server** | Only if you connect it | Requests to the server you configured |

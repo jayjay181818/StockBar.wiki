@@ -8,7 +8,7 @@ Stockbar is a native macOS app that shows your portfolio total and individual st
 
 *Overview, showing a fictional demo portfolio.*
 
-**This wiki describes Stockbar 3.8.2.** Where a page describes behaviour that changed in 3.8.0, 3.8.1 or 3.8.2, it says so.
+**This wiki describes Stockbar 3.9.0.**
 
 ## Who it is for
 
@@ -39,7 +39,7 @@ Stockbar is a native macOS app that shows your portfolio total and individual st
 | [Main Window](Main-Window) | Every sidebar section, the View menu and keyboard shortcuts |
 | [Portfolio and Holdings](Portfolio-and-Holdings) | The Holdings table, editing, sources that coexist |
 | [Alerts](Alerts) | Price alerts and notifications |
-| [Charts and Analytics](Charts-and-Analytics) | Performance, Risk and Allocation |
+| [Charts and Analytics](Charts-and-Analytics) | Charts, Risk and Allocation |
 | [Trading 212](Trading-212) | Read-only broker sync |
 | [Folync](Folync) | A self-hosted portfolio source |
 | [Market Data and Python](Market-Data-and-Python) | Providers, API keys, Python setup, refresh behaviour |
@@ -60,7 +60,13 @@ Stockbar is a native macOS app that shows your portfolio total and individual st
 | [Branches and Releases](Branches-and-Releases) | `testing`, `main`, `experimental`, how builds are made |
 | [Performance and Benchmarks](Performance-and-Benchmarks) | The benchmark scripts and the experimental log |
 
-## What is new in 3.8.2
+## What is new in 3.9.0
+
+- The [main window](Main-Window) has a floating sidebar, six Overview periods and four new pages. Activity and Trades use Folync records. Income and Calendar also work with local and Trading 212 holdings.
+- The portfolio popover ranks holdings by their move over the selected day, week or month. The popover and Overview show upcoming dividends and earnings already saved on your Mac. [Menu Bar](Menu-Bar#the-portfolio-popover)
+- Holdings adds portfolio weights and optional company logos. The numbered keyboard shortcuts now follow sidebar order. [Release notes](https://github.com/jayjay181818/StockBar/releases/tag/v3.9.0)
+
+## What was new in 3.8.2
 
 - **The Folync portfolio chart appears at once.** The portfolio popover and the Overview draw the history saved from Folync's last answer straight away, marked **Checking Folync**, and update when Folync replies. See [Menu Bar](Menu-Bar#the-portfolio-popover).
 - **"Couldn't reach Folync".** When Folync doesn't answer, a period with nothing saved says so instead of asking for more stored history, and the log records why. See [Troubleshooting](Troubleshooting#the-portfolio-chart-says-couldnt-reach-folync).
