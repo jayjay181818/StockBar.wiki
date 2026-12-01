@@ -40,6 +40,8 @@ DataModel (@MainActor @Observable)        central state hub
 
 Shared models (`DataModel`, `RealTimeTrade`, `HistoricalDataManager`, `CurrencyConverter` and the shared services) use `@Observable`, so SwiftUI redraws only the views that read the property that changed. State that views must not track is `@ObservationIgnored`. AppKit and service code subscribe through `ObservationPublisher`, which replaces `$property` publishers. View-owned chart view models stay `ObservableObject` with `@StateObject`.
 
+**The day's change** of a local or Trading 212 portfolio is measured from one moment, the end of the most recent trading day: the later of New York's and London's official closes ([DayChangeBaseline.swift](https://github.com/jayjay181818/StockBar/blob/main/Stockbar/Data/DayChangeBaseline.swift)). The two exchange calendars, holidays and short days for 2026 to 2028, are `Resources/us_equity_sessions.json` and `Resources/uk_equity_sessions.json`, read by `ExchangeSessionCalendar` in `USOvernightSession.swift`, which also decides when a US share's overnight price applies. `RealTimeTrade.dayChangeBaseline(at:)` feeds `PortfolioCalculationService`, the menu bar items, Allocation, the Charts page and percentage alerts. Folync holdings keep Folync's figures. See the repository's [Architecture.md](https://github.com/jayjay181818/StockBar/blob/main/Docs/Architecture.md) for the details.
+
 ## Three portfolio sources
 
 Three sources coexist and must stay non-destructive to each other:

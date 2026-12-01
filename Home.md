@@ -8,7 +8,7 @@ Stockbar is a native macOS app that shows your portfolio total and individual st
 
 *Overview, showing a fictional demo portfolio.*
 
-**This wiki describes Stockbar 3.9.0.**
+**This wiki describes Stockbar 3.9.1.**
 
 ## Who it is for
 
@@ -60,7 +60,12 @@ Stockbar is a native macOS app that shows your portfolio total and individual st
 | [Branches and Releases](Branches-and-Releases) | `testing`, `main`, `experimental`, how builds are made |
 | [Performance and Benchmarks](Performance-and-Benchmarks) | The benchmark scripts and the experimental log |
 
-## What is new in 3.9.0
+## What is new in 3.9.1
+
+- **Today's change starts from the last official close.** For a local or Trading 212 portfolio, the day runs from the later of the New York and London closes, with each market's holidays and short days. Before New York opens, a US share shows about no change instead of the previous session's move. [Menu Bar](Menu-Bar#what-today-means)
+- **Overnight prices for US shares**, in the menu bar and the stock popover, marked **Overnight**. [Menu Bar](Menu-Bar#overnight-prices) · [Release notes](https://github.com/jayjay181818/StockBar/releases/tag/v3.9.1)
+
+## What was new in 3.9.0
 
 - The [main window](Main-Window) has a floating sidebar, six Overview periods and four new pages. Activity and Trades use Folync records. Income and Calendar also work with local and Trading 212 holdings.
 - The portfolio popover ranks holdings by their move over the selected day, week or month. The popover and Overview show upcoming dividends and earnings already saved on your Mac. [Menu Bar](Menu-Bar#the-portfolio-popover)

@@ -14,7 +14,7 @@ Open **Alerts** in the sidebar (⌘4). Alerts work for every holding and watchli
    |---|---|
    | **Price rises above** | The price crosses up through the threshold. |
    | **Price falls below** | The price crosses down through the threshold. |
-   | **Price moves from previous close by** | The price has moved from the previous close by the percentage you enter. |
+   | **Price moves from previous close by** | The price has moved by the percentage you enter from the last close, the same close [today's change](Menu-Bar#what-today-means) is measured from. While that close isn't known, the alert waits. |
 
 4. Enter the **Threshold**: a price for the first two conditions, or a percentage between 0 and 100 for the third. The locale's decimal separator is accepted. The threshold must be greater than zero.
 5. Choose **Add**.

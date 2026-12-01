@@ -38,7 +38,19 @@ Select **Today**, **1 week** or **1 month** to see the total change and a chart 
 - No percentage is shown when net deposits are zero or negative.
 - The menu bar item, which shows the day's change, and the per-stock popovers are not affected.
 
-The **Today** chart values your current holdings across the last 24 hours using the stored price history and live samples. It skips timestamps with low coverage and requests missing history in the background when coverage is thin.
+The **Today** chart values your current holdings across the last 24 hours using the stored price history and live samples. It skips timestamps with low coverage and requests missing history in the background when coverage is thin. When the day's change is known, a dotted line marks the portfolio at the close it is measured from, labelled **Last close**.
+
+### What "today" means
+
+*Since 3.9.1.* For a local or Trading 212 portfolio, today's change is measured from one moment: the end of the most recent trading day. That is the later of the New York and London official closes that day: 16:00 in New York (13:00 on its early-close days) and 16:30 in London (12:30 on Christmas Eve and New Year's Eve). On a day only one of them trades, because the other has a holiday, it is that one's close. Each holding is compared with its own market's official close at or before that moment.
+
+- At 09:13 on a Monday in the UK, a US share shows almost no change: New York hasn't opened since Friday's close. A London share shows its move since Friday's close, all day, including after London shuts at 16:30.
+- Once New York closes on Monday, both are measured from Monday's closes.
+- Holdings on other exchanges, and dates beyond the calendars Stockbar carries (2026 to 2028), use the provider's previous close.
+- If Stockbar can't tell that a quote's previous close is the one it needs, for example because the quote is days old, that holding's change shows "–" and is left out of the day total.
+- A [Folync](Folync) portfolio shows Folync's own day figures.
+
+This applies everywhere the day's change appears: the menu bar, both popovers, Holdings, the Overview, Allocation and percentage [alerts](Alerts).
 
 ## Stock items
 
@@ -97,11 +109,20 @@ Click a stock item for its popover:
 
 - A **price chart** with ranges **24h**, **1 Week** and **1 Month**. Hover to read the price at any point. A symbol with no stored history shows **No history yet** rather than a flat line.
 - An optional **benchmark line**: the S&P 500 behind US listings, or the FTSE 100 behind London listings. Switch it off in **Settings → Menu Bar → Stock Popover → Compare with a benchmark** (default on).
-- **Market Value**, **Total P&L** and **Units**. For a local holding, the pencil beside **Units** opens **Edit Units** (the current locale's decimal separator is accepted). A lock means the quantity comes from a linked source ([Trading 212](Trading-212) or [Folync](Folync)) and cannot be edited here.
+- **Market Value**, **Total P&L** and **Units**. For a local or Trading 212 holding, the 24h view's P&L is **1D P&L**, measured from the last close (see [What "today" means](#what-today-means)) rather than from the start of the chart. For a local holding, the pencil beside **Units** opens **Edit Units** (the current locale's decimal separator is accepted). A lock means the quantity comes from a linked source ([Trading 212](Trading-212) or [Folync](Folync)) and cannot be edited here.
 - If updates for the symbol have been paused after repeated failures, the popover says so and offers **Retry Now**. See [Market Data and Python](Market-Data-and-Python#when-a-symbol-keeps-failing).
 - The same footer as the portfolio popover.
 
 Popovers follow the **Theme** in **Settings → Appearance**.
+
+### Overnight prices
+
+*New in 3.9.1.* A US share can trade overnight on the 24-hour venues, from 21:00 to about 04:00 New York time (usually 02:00 to 09:00 UK time) before each US trading day, starting with the session for Monday 7 December 2026.
+
+- **In the popover**, a line shows the overnight price and its change from the official close of the session before, and below it the source (Yahoo, or Folync), when the price was seen and the trading day it belongs to. Until a price has been seen it says **Overnight quote unavailable** or **Overnight coverage unknown**.
+- **In the menu bar**, the item shows the overnight price and change followed by **Overnight**. An item whose template includes `{dayPL}` keeps its figures and adds ☾. Hover over the item for the details.
+- A move of more than 25% either way is shown without a change, since an unannounced share split can't be told apart from a real move.
+- The overnight price doesn't change today's change, Folync's figures or the charts.
 
 ## Visibility
 

@@ -6,6 +6,10 @@ For how releases are made, see [Branches and Releases](Branches-and-Releases). F
 
 ## 3.x
 
+### Version 3.9.1 (2026-12-01): Today from the last close, and overnight prices
+
+For a local or Trading 212 portfolio, today's change is measured from one moment: the end of the most recent trading day, the later of the New York and London official closes, with holidays, New York's early closes and London's half days for 2026 to 2028. Before New York opens, a US share shows about no change instead of the previous session's move. The stock popover's 24h view is labelled **1D P&L**, and the Today graph's dotted line **Last close**. A holding whose previous close can't be matched to the right day shows "–" and is left out of the day total. US shares also show their overnight price from the 24-hour venues, in the menu bar and the stock popover, without changing today's change. A Folync portfolio keeps Folync's own day figures. [Release notes](https://github.com/jayjay181818/StockBar/releases/tag/v3.9.1)
+
 ### Version 3.9.0 (2026-11-28)
 
 The redesigned window adds Activity, Trades, Income and Calendar. The portfolio popover shows gains, losses and movers for the selected period and loads weekly and monthly Folync histories faster. Holdings adds weights, an amounts/percent switch and optional company logos. The new sidebar order also changes the numbered keyboard shortcuts. [Release notes](https://github.com/jayjay181818/StockBar/releases/tag/v3.9.0)

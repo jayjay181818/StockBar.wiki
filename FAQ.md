@@ -58,6 +58,8 @@ Short answers, with links to the page that has the detail.
 
 **Why has a stock stopped updating?** After five consecutive failures a symbol is paused for an hour. Open its popover and choose **Retry Now**. See [Troubleshooting](Troubleshooting#a-symbol-has-stopped-updating).
 
+**Why does a US share show no change in the morning?** For a local or Trading 212 portfolio, today's change runs from the end of the most recent trading day, the later of the New York and London closes. Before New York opens, a US share's price is still its last close, so its change is about zero, while a London share shows its move since its own last close. See [What "today" means](Menu-Bar#what-today-means).
+
 **What does "—" mean?** The value is not available yet: no price, not enough history, or no current exchange rate for a conversion.
 
 **Why is Risk or correlation empty?** They are computed from stored history. Correlation needs at least 20 common trading days. Leave Stockbar running.

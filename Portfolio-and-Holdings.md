@@ -23,7 +23,7 @@ Below the tiles, a search box filters the table by ticker, display name or compa
 | **Instrument** | Ticker, with a **Watchlist** tag where it applies, and the company name beneath. |
 | **Price** | The latest display price. |
 | **Value** | Price multiplied by units. A watchlist symbol shows "—". |
-| **Today** | Profit or loss compared with the previous close. |
+| **Today** | Profit or loss since the holding's last official close (Folync's own figure for a Folync holding). |
 | **Total gain** | Gain or loss on the holding, in the selected display format. |
 | **Weight** | The holding’s share of portfolio value. Folync supplies the weight for its holdings. |
 | **Menu Bar** | A switch that gives the symbol its own [menu bar item](Menu-Bar#stock-items). |
@@ -60,9 +60,9 @@ Profit and loss columns are shown outside edit mode, so that the editing fields 
 ## How the figures are worked out
 
 - **Value** is the current price multiplied by the units.
-- **Today** compares the current price with the previous close.
+- **Today** compares the current price with the holding's last official close: since 3.9.1, the close at or before the end of the most recent trading day, the later of the New York and London closes. See [What "today" means](Menu-Bar#what-today-means).
 - **Total P&L** compares the current price with the average cost, normalised for pence and converted when your cost was entered in a different currency from the quote.
-- Linked [Trading 212](Trading-212) positions take their quantity, price, average cost and profit and loss from the broker. Stockbar's own previous-close calculation is kept for the **Today** figure.
+- Linked [Trading 212](Trading-212) positions take their quantity, price, average cost and profit and loss from the broker. Stockbar's own last-close calculation is kept for the **Today** figure.
 - [Folync](Folync) holdings take their financial fields from Folync.
 - Missing values are shown as "—", not as a price or as zero.
 
