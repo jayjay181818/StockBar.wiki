@@ -1,6 +1,6 @@
 # Folync
 
-Folync is an optional, **self-hosted** portfolio source. If you run your own Folync instance, Stockbar can use it as the authoritative, read-only source for your holdings, valuation, cash, profit and loss, freshness and history. If you do not, ignore this page: Folync is off by default and Stockbar works fully without it.
+Folync is an optional, **self-hosted** portfolio source. If you run your own Folync instance, Stockbar can use it as the authoritative, read-only source for your holdings, valuation, cash, profit and loss, freshness and history. Folync is a private project that hasn't been released to the public yet. If you don't run it, ignore this page: Folync is off by default, and Stockbar works fully without it on manual holdings or a [Trading 212](Trading-212) account, with market data from Yahoo Finance (and optionally FMP or Twelve Data). Only the Activity and Trades pages need Folync.
 
 Everything is in **Settings → Connections → Folync Portfolio Source**.
 

@@ -12,7 +12,7 @@ Stockbar is a native macOS app that shows your portfolio total and individual st
 
 ## Who it is for
 
-- **People who hold shares and want to see them at a glance.** Enter your holdings by hand, or link a read-only [Trading 212](Trading-212) account, or use a self-hosted [Folync](Folync) instance as the source.
+- **People who hold shares and want to see them at a glance.** Enter your holdings by hand, or link a read-only [Trading 212](Trading-212) account, or use a self-hosted [Folync](Folync) instance, a private project not yet released to the public, as the source.
 - **People with UK listings.** Pence (GBX) are handled once, at the point the price arrives. See [Getting Started](Getting-Started#uk-stocks-and-pence).
 - **People who care where their data goes.** Nothing leaves your Mac except the ticker symbols sent to market-data providers and the update check. See [Privacy and Security](Privacy-and-Security).
 - **Developers** who want to read, build or contribute. The developer pages start at [Architecture](Architecture).
@@ -41,7 +41,7 @@ Stockbar is a native macOS app that shows your portfolio total and individual st
 | [Alerts](Alerts) | Price alerts and notifications |
 | [Charts and Analytics](Charts-and-Analytics) | Charts, Risk and Allocation |
 | [Trading 212](Trading-212) | Read-only broker sync |
-| [Folync](Folync) | A self-hosted portfolio source |
+| [Folync](Folync) | A self-hosted portfolio source (private, not yet public) |
 | [Market Data and Python](Market-Data-and-Python) | Providers, API keys, Python setup, refresh behaviour |
 | [Settings Reference](Settings-Reference) | Every setting, its default and what it does |
 | [Updates and Channels](Updates-and-Channels) | Stable, Testing and Experimental |
