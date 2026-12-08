@@ -54,7 +54,7 @@ This applies everywhere the day's change appears: the menu bar, both popovers, H
 
 ## Stock items
 
-Each visible holding can have its own item. Turn a holding's item on or off with its **Menu Bar** switch in [Holdings](Portfolio-and-Holdings), or hide all of them at once (see [Visibility](#visibility)).
+Each visible holding can have its own item. Turn a holding's item on or off with its **Menu Bar** switch in [Holdings](Portfolio-and-Holdings), or hide all of them at once (see [Visibility](#visibility)). Items can also follow a [schedule](#schedule), for example to leave the menu bar after their market closes.
 
 Format them in **Settings → Menu Bar → Stock Items**. A **Preview** row shows the result.
 
@@ -135,6 +135,28 @@ Popovers follow the **Theme** in **Settings → Appearance**.
 
 The setting explains its own state: for example "No external display — stock items are hidden until one is connected."
 
+## Schedule
+
+*New in 3.9.2.* **Settings → Menu Bar → Menu Bar Schedule** sets when stock items are shown. It has one row each for **London shares**, **US shares** and **Other listings**. Each row shows the schedule and whether its items are shown now, with when that changes, for example "Shown now; hides Sat 01:00". Click **Edit…** to change it.
+
+| Schedule | Shows the item |
+|---|---|
+| **Always** (the default) | At all times |
+| **Market hours** | While the exchange trades, from a chosen time before the open until a chosen time after the close. London and US shares only. |
+| **Custom times** | On chosen days of the week, between two clock times |
+
+- **Market hours follow the exchange's calendar.** London trades 08:00–16:30 and New York 09:30–16:00, local time. Weekends, holidays and half days come from the calendars Stockbar carries for 2026 to 2028; outside those years an item is shown at all times. **Appear before the open** and **Stay after the close** can each be **None**, 15 or 30 minutes, or 1, 2, 4 or 6 hours (by default none before and 1 hour after).
+- **Session.** Market hours follow **Regular hours** unless you choose another:
+  - US shares can follow **Pre-market and after-hours**, 04:00–20:00 New York.
+  - London and US shares can follow **Around the clock**. It runs from 20:00 New York on the evening before each New York trading day until 20:00 on it, so from Sunday evening until Friday 20:00 New York, when US after-hours end. In the UK that is 01:00 on Saturday for most of the year, or midnight in the weeks when only one of the UK and US has changed its clocks.
+  - A London share on Around the clock follows New York's calendar, so it stays until the US week ends.
+- **Custom times.** Tick the **Days** and set **From** and **Until**. The times are in the time zone the Mac was in when you first chose Custom times, which is named under them. An end at or before the start runs past midnight. For example, 07:30 until 01:00 on weekdays keeps Friday's item until 01:00 on Saturday.
+- **A holding's own schedule.** Click the clock beside its **Menu Bar** switch in [Holdings](Portfolio-and-Holdings). The clock is filled when the holding has its own schedule. To follow the market again, choose **Same as London shares** (or its own market) under **Show**.
+- **Which market a holding follows.** A London listing follows London shares, a plain US ticker follows US shares, and anything else follows Other listings. So does a holding whose exchange time zone is known but isn't London's or New York's.
+- The portfolio item isn't scheduled. A hidden stock's prices and alerts keep updating. [Visibility](#visibility) still applies on top of the schedule.
+- Data Health's **Menu Bar** tile counts the items shown now.
+- Stockbar works out when the next item appears or disappears and wakes once at that time. It also checks after the Mac wakes and when its clock or time zone changes.
+
 ## When an item is missing
 
-A full menu bar, the notch or a menu bar manager can push an item out of sight. Check the manager's hidden section, or quit a few other menu bar apps. Then check **Show portfolio total in the menu bar**, **Show stocks in the menu bar**, **Only with an external display** and the holding's own **Menu Bar** switch. More in [Troubleshooting](Troubleshooting#a-menu-bar-item-is-missing).
+A full menu bar, the notch or a menu bar manager can push an item out of sight. Check the manager's hidden section, or quit a few other menu bar apps. Then check **Show portfolio total in the menu bar**, **Show stocks in the menu bar**, **Only with an external display**, the [schedule](#schedule) and the holding's own **Menu Bar** switch. More in [Troubleshooting](Troubleshooting#a-menu-bar-item-is-missing).

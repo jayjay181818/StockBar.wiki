@@ -6,6 +6,10 @@ For how releases are made, see [Branches and Releases](Branches-and-Releases). F
 
 ## 3.x
 
+### Version 3.9.2 (2026-12-08): Menu bar schedule
+
+Stock items in the menu bar can follow a schedule, set in **Settings → Menu Bar → Menu Bar Schedule** for London shares, US shares and other listings, or for one holding with the clock beside its Menu Bar switch in Holdings. **Market hours** follows the exchange's calendar for 2026 to 2028, with a chosen time before the open and after the close. US shares can follow pre-market and after-hours, and London and US shares can stay around the clock until 20:00 New York on Friday. **Custom times** sets days of the week and two clock times. Every item stays on **Always** until a schedule is chosen, and the portfolio item isn't scheduled. [Release notes](https://github.com/jayjay181818/StockBar/releases/tag/v3.9.2)
+
 ### Version 3.9.1 (2026-12-01): Today from the last close, and overnight prices
 
 For a local or Trading 212 portfolio, today's change is measured from one moment: the end of the most recent trading day, the later of the New York and London official closes, with holidays, New York's early closes and London's half days for 2026 to 2028. Before New York opens, a US share shows about no change instead of the previous session's move. The stock popover's 24h view is labelled **1D P&L**, and the Today graph's dotted line **Last close**. A holding whose previous close can't be matched to the right day shows "–" and is left out of the day total. US shares also show their overnight price from the 24-hour venues, in the menu bar and the stock popover, without changing today's change. A Folync portfolio keeps Folync's own day figures. [Release notes](https://github.com/jayjay181818/StockBar/releases/tag/v3.9.1)

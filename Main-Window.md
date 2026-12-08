@@ -62,7 +62,7 @@ The status and controls for the daily backup: **Last Backup**, **Saved Backups**
 
 ## Data Health
 
-Where Stockbar's numbers come from and how fresh they are. Its tiles are **Prices**, **Exchange Rates**, **Portfolio Source**, **Tracked Symbols** (with the number that are watchlist only), **Menu Bar** and **Preferred Currency**.
+Where Stockbar's numbers come from and how fresh they are. Its tiles are **Prices**, **Exchange Rates**, **Portfolio Source**, **Tracked Symbols** (with the number that are watchlist only), **Menu Bar** (how many stock items are shown now, and whether others are hidden by their [schedule](Menu-Bar#schedule)) and **Preferred Currency**.
 
 ## Diagnostics
 

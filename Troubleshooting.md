@@ -49,7 +49,7 @@ Choose **Set Up Automatically**. It needs an internet connection and usually tak
 
 - A full menu bar, the notch or a menu bar manager can hide an item. Open the manager's hidden section, or quit a few other menu bar apps.
 - **The portfolio total** needs **Settings → Menu Bar → Portfolio Menu Bar → Show portfolio total in the menu bar**, which is off until you turn it on.
-- **Stock items** need **Show stocks in the menu bar**, must not be limited by **Only with an external display** when no external display is connected, and the holding's own **Menu Bar** switch must be on.
+- **Stock items** need **Show stocks in the menu bar**, must not be limited by **Only with an external display** when no external display is connected, and the holding's own **Menu Bar** switch must be on. Its [menu bar schedule](Menu-Bar#schedule) must also allow it at that time: **Settings → Menu Bar → Menu Bar Schedule** says whether each market's items are shown now, and a filled clock beside a holding's switch in Holdings means it has its own schedule.
 
 ## An update will not install
 

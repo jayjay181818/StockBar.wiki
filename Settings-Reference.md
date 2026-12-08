@@ -59,6 +59,20 @@ In a development build made from source, only the version and a note are shown: 
 | **Show stocks in the menu bar** | On | Off hides every stock item. |
 | **Only with an external display** | Off | Hides stock items while only the built-in display is in use. Disabled while stocks are hidden. |
 
+### Menu Bar Schedule
+
+*New in 3.9.2.* One row each for **London shares**, **US shares** and **Other listings**, showing the schedule and whether its items are shown now. **Edit…** opens:
+
+| Setting | Choices | Default | What it does |
+|---|---|---|---|
+| **Show** | **Always**, **Market hours** (London and US shares), **Custom times** | **Always** | When the market's stock items are shown. |
+| **Session** | **Regular hours**; **Pre-market and after-hours** (US shares); **Around the clock** (London and US shares) | **Regular hours** | The session Market hours follows. |
+| **Appear before the open** | None, 15 or 30 minutes, 1, 2, 4 or 6 hours | None | Market hours only. |
+| **Stay after the close** | None, 15 or 30 minutes, 1, 2, 4 or 6 hours | 1 hour | Market hours only. |
+| **Days**, **From**, **Until** | Days of the week and two times | Weekdays, 08:00 until 17:00 | Custom times only. An end at or before the start runs past midnight. |
+
+A holding's own schedule is set with the clock beside its **Menu Bar** switch in Holdings. See [Menu Bar](Menu-Bar#schedule).
+
 ### Portfolio Menu Bar
 
 | Setting | Choices | Default | What it does |
@@ -179,6 +193,7 @@ These are the keys Stockbar stores in its defaults domain (`com.stockbar`). Do n
 | Decimal Places, Show currency symbols | `menuBarDecimalPlaces`, `menuBarShowCurrency` |
 | Show stocks in the menu bar | `hideAllMenuBarItems` (inverted) |
 | Only with an external display | `menuBarRequireExternalDisplayForStocks` |
+| Menu Bar Schedule, and each holding's own | `menuBar.schedules.v1` (JSON) |
 | Portfolio Menu Bar | `portfolioMenuBarIsEnabled`, `portfolioMenuBarCurrency`, `portfolioMenuBarDayGainFormat`, `portfolioMenuBarDecimalPlaces` |
 | Compare with a benchmark | `menu.benchmarkComparisonEnabled` |
 | Theme | `appearanceMode` |

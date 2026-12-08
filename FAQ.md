@@ -76,11 +76,13 @@ Short answers, with links to the page that has the detail.
 
 ## Menu bar
 
-**My stock items disappeared.** Check **Settings → Menu Bar → Menu Bar Visibility**, and each holding's own **Menu Bar** switch. macOS may also hide items when the menu bar is full. See [Menu Bar](Menu-Bar).
+**My stock items disappeared.** Check **Settings → Menu Bar → Menu Bar Visibility** and **Menu Bar Schedule**, and each holding's own **Menu Bar** switch and schedule. macOS may also hide items when the menu bar is full. See [Menu Bar](Menu-Bar).
 
 **The portfolio total is not in the menu bar.** It is off until you switch on **Show portfolio total in the menu bar**, and a full menu bar, the notch or a menu bar manager can hide it.
 
 **Can I customise the text?** Yes: **Settings → Menu Bar → Display Mode → Custom Template**, with tokens listed in [Menu Bar](Menu-Bar#custom-templates).
+
+**Can stock items leave the menu bar when their market is shut?** Yes, since 3.9.2: **Settings → Menu Bar → Menu Bar Schedule** shows London shares, US shares and other listings in market hours or at chosen times, and any holding can have its own schedule. See [Menu Bar](Menu-Bar#schedule).
 
 **Colours are not showing.** Turn on **Color Coding** in **Settings → General**.
 

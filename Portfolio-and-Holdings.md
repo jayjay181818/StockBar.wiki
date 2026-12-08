@@ -26,7 +26,7 @@ Below the tiles, a search box filters the table by ticker, display name or compa
 | **Today** | Profit or loss since the holding's last official close (Folync's own figure for a Folync holding). |
 | **Total gain** | Gain or loss on the holding, in the selected display format. |
 | **Weight** | The holding’s share of portfolio value. Folync supplies the weight for its holdings. |
-| **Menu Bar** | A switch that gives the symbol its own [menu bar item](Menu-Bar#stock-items). |
+| **Menu Bar** | A switch that gives the symbol its own [menu bar item](Menu-Bar#stock-items), and a clock that sets the item's own [schedule](Menu-Bar#schedule) (filled when it has one). |
 
 Click a column header to sort. Choose **Amounts** or **Percent** above the table to change both gain columns. To put a logo beside the instrument, turn on **Settings → Appearance → Show company logos**. Amounts are signed and formatted, for example `+$12,345.67`. Until you sort, the table and the menu bar follow your saved order.
 
@@ -40,7 +40,7 @@ In edit mode the table changes to show the fields you can edit:
 
 | Column | What you can do |
 |---|---|
-| **Menu Bar** | Turn the symbol's menu bar item on or off. |
+| **Menu Bar** | Turn the symbol's menu bar item on or off; the clock beside it sets the item's own schedule. |
 | **Symbol** | Type a Yahoo Finance symbol. See [Getting Started](Getting-Started#symbol-formats). |
 | **Units** | Units held. Fractional units are kept as entered. Text that cannot be read counts as 0 units and is flagged. |
 | **Avg Cost** | Average cost per unit. Text that cannot be read leaves cost and profit and loss blank and is flagged. |

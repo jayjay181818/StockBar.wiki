@@ -8,7 +8,7 @@ Stockbar is a native macOS app that shows your portfolio total and individual st
 
 *Overview in Stockbar 3.9.1.*
 
-**This wiki describes Stockbar 3.9.1.**
+**This wiki describes Stockbar 3.9.2.**
 
 ## Who it is for
 
@@ -60,7 +60,11 @@ Stockbar is a native macOS app that shows your portfolio total and individual st
 | [Branches and Releases](Branches-and-Releases) | `testing`, `main`, `experimental`, how builds are made |
 | [Performance and Benchmarks](Performance-and-Benchmarks) | The benchmark scripts and the experimental log |
 
-## What is new in 3.9.1
+## What is new in 3.9.2
+
+- **Menu bar schedule.** Choose when stock items are shown, for London shares, US shares and other listings, or for one holding: in market hours with a margin before the open and after the close, until US after-hours end on Friday, or on chosen days between two times. Every item is still shown at all times until you choose a schedule. [Menu Bar](Menu-Bar#schedule) · [Release notes](https://github.com/jayjay181818/StockBar/releases/tag/v3.9.2)
+
+## What was new in 3.9.1
 
 - **Today's change starts from the last official close.** For a local or Trading 212 portfolio, the day runs from the later of the New York and London closes, with each market's holidays and short days. Before New York opens, a US share shows about no change instead of the previous session's move. [Menu Bar](Menu-Bar#what-today-means)
 - **Overnight prices for US shares**, in the menu bar and the stock popover, marked **Overnight**. [Menu Bar](Menu-Bar#overnight-prices) · [Release notes](https://github.com/jayjay181818/StockBar/releases/tag/v3.9.1)
