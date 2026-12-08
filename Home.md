@@ -8,7 +8,7 @@ Stockbar is a native macOS app that shows your portfolio total and individual st
 
 *Overview in Stockbar 3.9.1.*
 
-**This wiki describes Stockbar 3.9.2.**
+**This wiki describes Stockbar 3.9.3.**
 
 ## Who it is for
 
@@ -60,7 +60,12 @@ Stockbar is a native macOS app that shows your portfolio total and individual st
 | [Branches and Releases](Branches-and-Releases) | `testing`, `main`, `experimental`, how builds are made |
 | [Performance and Benchmarks](Performance-and-Benchmarks) | The benchmark scripts and the experimental log |
 
-## What is new in 3.9.2
+## What is new in 3.9.3
+
+- The portfolio popover's chart no longer draws over its **Last close** label; the label moves to a clear place beside the dotted line. [Menu Bar](Menu-Bar#the-portfolio-popover)
+- Stockbar's own Python environment installs newer supporting packages when it is set up or rebuilt. [Market Data and Python](Market-Data-and-Python) · [Release notes](https://github.com/jayjay181818/StockBar/releases/tag/v3.9.3)
+
+## What was new in 3.9.2
 
 - **Menu bar schedule.** Choose when stock items are shown, for London shares, US shares and other listings, or for one holding: in market hours with a margin before the open and after the close, until US after-hours end on Friday, or on chosen days between two times. Every item is still shown at all times until you choose a schedule. [Menu Bar](Menu-Bar#schedule) · [Release notes](https://github.com/jayjay181818/StockBar/releases/tag/v3.9.2)
 
