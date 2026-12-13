@@ -8,7 +8,7 @@ Stockbar is a native macOS app that shows your portfolio total and individual st
 
 *Overview in Stockbar 3.9.1.*
 
-**This wiki describes Stockbar 3.9.3.**
+**This wiki describes Stockbar 3.9.4.**
 
 ## Who it is for
 
@@ -60,7 +60,14 @@ Stockbar is a native macOS app that shows your portfolio total and individual st
 | [Branches and Releases](Branches-and-Releases) | `testing`, `main`, `experimental`, how builds are made |
 | [Performance and Benchmarks](Performance-and-Benchmarks) | The benchmark scripts and the experimental log |
 
-## What is new in 3.9.3
+## What is new in 3.9.4
+
+- **Reminders.** A card on the Alerts page sends a notification the last weekday before a holding goes ex-dividend or reports earnings, and on the day a dividend is paid, at 09:00. All three switches are off until you turn them on. [Alerts](Alerts#reminders)
+- Price alerts and reminders are shown while the Stockbar window is in front, and a click opens Alerts or Calendar. [Alerts](Alerts#notifications)
+- **Glass effects** in Settings → Appearance turns the see-through window off; in light mode the solid window is light grey. [Settings Reference](Settings-Reference#appearance)
+- Fixes for backup restore, ticker editing, Trading 212 sync, London and foreign-currency prices, chart history, risk figures and price alerts. [Release notes](https://github.com/jayjay181818/StockBar/releases/tag/v3.9.4)
+
+## What was new in 3.9.3
 
 - The portfolio popover's chart no longer draws over its **Last close** label; the label moves to a clear place beside the dotted line. [Menu Bar](Menu-Bar#the-portfolio-popover)
 - Stockbar's own Python environment installs newer supporting packages when it is set up or rebuilt. [Market Data and Python](Market-Data-and-Python) · [Release notes](https://github.com/jayjay181818/StockBar/releases/tag/v3.9.3)
