@@ -96,6 +96,7 @@ See [Menu Bar](Menu-Bar) for what each of these looks like.
 | Setting | Choices | Default | What it does |
 |---|---|---|---|
 | **Theme** | **System**, **Light**, **Dark** | **System** | Applies to the Stockbar window and menu bar popovers. |
+| **Glass effects** | On or off | On | Since 3.9.4. Off makes the Stockbar window, sidebar and cards solid, as with macOS's Reduce Transparency; in light mode the solid window is light grey. Applies at once. Menu bar popovers are not affected. |
 | **Show company logos** | On or off | Off | Looks up visible ticker symbols with Financial Modeling Prep for Holdings and stock popovers. |
 
 ## Connections

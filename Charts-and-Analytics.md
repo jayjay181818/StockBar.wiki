@@ -55,7 +55,7 @@ How the figures are made:
 
 - **Sharpe and Sortino use one 4% annual risk-free rate** (introduced in 3.5.0, when risk figures changed).
 - Value at risk is historical, annualised from daily returns that leave out buys and sells.
-- Weekends are left out of daily returns, and missing observations are ignored rather than treated as zero.
+- Weekends are left out of daily returns, and missing observations are ignored rather than treated as zero. Since 3.9.4 the move across a missed trading day counts once, so a fall is not hidden, and the page says how many of the expected trading sessions were recorded.
 - A figure that cannot be worked out is shown as a dash. The screen says how many days its figures rest on.
 - With no stored history, the screen says **No Historical Data Available**. Leave Stockbar running and data accumulates. The 3.5.0 notes say Risk needs at least 20 trading days.
 

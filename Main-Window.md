@@ -1,6 +1,6 @@
 # Main Window
 
-The main window holds everything except the menu bar items. Open it from the Dock icon, from **Open Stockbar** (⌘O), or from the **Open Stockbar** button in either popover. It remembers its size, position and last screen. Motion follows **System Settings → Accessibility → Display → Reduce Motion**.
+The main window holds everything except the menu bar items. Open it from the Dock icon, from **Open Stockbar** (⌘O), or from the **Open Stockbar** button in either popover. It remembers its size, position and last screen. Motion follows **System Settings → Accessibility → Display → Reduce Motion**. The window is see-through; **Settings → Appearance → Glass effects** (since 3.9.4) or macOS's Reduce Transparency makes it solid.
 
 ## The sidebar
 
@@ -32,7 +32,7 @@ The positions table, with search, summary tiles and an **Edit** mode. See [Portf
 
 ## Alerts
 
-Price alerts and their notifications. See [Alerts](Alerts).
+Price alerts, the **Reminders** card and their notifications. See [Alerts](Alerts).
 
 ## Activity and Trades
 

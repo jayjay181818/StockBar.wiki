@@ -27,7 +27,7 @@ The same controls are in **Settings → Advanced → Backups**. Make a backup be
 
 1. Choose **Restore from Backup…**. The sheet lists your backups.
 2. Choose **Preview** on one to see what it holds: the stocks, their units and average cost, and a count.
-3. Choose **Restore** and confirm. This replaces your current portfolio with the backup. **A copy of the current portfolio is saved first**, so you can restore that one if you change your mind.
+3. Choose **Restore** and confirm. This replaces your current portfolio with the backup. **A copy of the current portfolio is saved first**, so you can restore that one if you change your mind. Since 3.9.4, if that copy cannot be saved, nothing is restored, and while Folync provides the portfolio you switch to the local portfolio before restoring.
 
 Restoring is safer in 3.x than before: backups are Folync-aware and keep more fields, and older backups still restore.
 

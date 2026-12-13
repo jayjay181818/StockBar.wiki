@@ -1,6 +1,6 @@
 # Alerts
 
-Alerts tell you when a price reaches a level you care about. They are delivered as macOS notifications.
+Alerts tell you when a price reaches a level you care about, and **Reminders** tell you about dividend and earnings dates. Both are delivered as macOS notifications.
 
 Open **Alerts** in the sidebar (⌘4). Alerts work for every holding and watchlist symbol, including those priced by [Folync](Folync) or [Trading 212](Trading-212).
 
@@ -39,8 +39,26 @@ Each alert is a row showing its symbol, condition and threshold, and when it las
 - Stockbar remembers the last price it checked for each alerted symbol, across launches. A level crossed while Stockbar was closed fires once, and one that already fired does not fire again at every start. Since 3.8.1 it saves that record once per refresh, and only when a price changed.
 - The row shows **Triggered** and a relative time, or **Condition met** if notifications are turned off.
 
+## Reminders
+
+Since 3.9.4 the **Reminders** card, under the alerts, sends a notification for dates on the [Calendar](Main-Window#income-and-calendar). It has three switches, all off until you turn them on:
+
+| Switch | When the reminder arrives |
+|---|---|
+| **The day before a holding goes ex-dividend** | The last weekday before the date, so a date on a Monday or at the weekend reminds you on the Friday |
+| **When a dividend is paid** | On the payment day, whatever the day of the week |
+| **The day before earnings** | The last weekday before the date |
+
+- Reminders arrive at 09:00 on their day. One that Stockbar learns of after 09:00 that day is sent straight away; one whose day has already passed when you turn its switch on is not sent.
+- A reminder names the holding and the event, never an amount. It says "tomorrow" when the date is the next day, and names the day otherwise.
+- Dates the Calendar marks as estimated are skipped. For a Folync portfolio the dividend dates are Folync's. For a local or Trading 212 portfolio they come from Yahoo, which gives payment dates for US shares only and none for funds or investment trusts; the card says so. Earnings dates come from Yahoo for either.
+- While any switch is on, Stockbar fetches the dates once a day, as well as when you open Income or Calendar.
+- The switches travel with [Export and Import](Backups-Export-and-Import).
+
 ## Notifications
 
-Allow notifications for Stockbar when macOS asks. If you have refused them, the Alerts screen shows **Notifications are turned off for Stockbar**: alerts are still checked, but macOS will not show them. **Open Notification Settings** takes you to the right pane in System Settings.
+For alerts and reminders, Stockbar asks macOS for permission to send notifications when you add or resume an alert or turn a Reminders switch on, never just because you opened the page. If a switch is on but macOS has never been asked, the Reminders card offers **Allow Notifications…**. If you have refused them, the Alerts screen shows **Notifications are turned off for Stockbar**: alerts and reminders are still worked out, but macOS will not show them. **Open Notification Settings** takes you to the right pane in System Settings.
+
+Since 3.9.4, price alerts and reminders are shown even while the Stockbar window is in front. Clicking a price alert opens Alerts; clicking a reminder opens Calendar. An alert whose notification fails to post is tried again with the next price, rather than counted as triggered.
 
 See also [Troubleshooting](Troubleshooting).

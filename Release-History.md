@@ -6,6 +6,10 @@ For how releases are made, see [Branches and Releases](Branches-and-Releases). F
 
 ## 3.x
 
+### Version 3.9.4 (2026-12-09): Reminders, Glass effects and fixes
+
+A **Reminders** card on the Alerts page sends a notification for dates on the Calendar: the last weekday before a holding goes ex-dividend or reports earnings, and the day a dividend is paid, at 09:00, never with an amount; estimated dates are skipped. Price alerts and reminders now show while the Stockbar window is in front, and a click opens Alerts or Calendar. **Settings → Appearance → Glass effects** turns the see-through window off; in light mode the solid window is light grey. The release also fixes ways a backup restore, a ticker edit or a Trading 212 sync could lose holdings, and ways London and foreign-currency prices, totals, chart history, risk figures, price alerts and refresh messages could be wrong. [Release notes](https://github.com/jayjay181818/StockBar/releases/tag/v3.9.4)
+
 ### Version 3.9.3 (2026-12-08): Last close label and Python packages
 
 The portfolio popover's chart drew its line over the **Last close** label on a day that ended near the last close; the label now sits just above or below the dotted line, at the right-hand end or else the left, wherever the line leaves room, and is drawn on top. Setting up or rebuilding Stockbar's own Python environment installs newer versions of five supporting packages, including certifi's list of trusted certificates; the pins checked at launch are unchanged, and an existing environment keeps its packages until it is rebuilt. [Release notes](https://github.com/jayjay181818/StockBar/releases/tag/v3.9.3)
