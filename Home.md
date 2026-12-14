@@ -1,5 +1,7 @@
 # Stockbar
 
+<img src="https://raw.githubusercontent.com/wiki/jayjay181818/StockBar/images/Stockbar-Ribbon.png" alt="Stockbar’s blue and cyan ribbon S" width="128" height="128">
+
 **Your portfolio, live in the macOS menu bar.**
 
 Stockbar is a native macOS app that shows your portfolio total and individual stock prices in the menu bar, with a main window for holdings, charts, risk and allocation analysis, price alerts, backups and settings. It runs on macOS 15.4 or later. It is written in Swift 6 (SwiftUI and AppKit), stores its data locally in Core Data, fetches market data through a bundled Python helper, and updates itself with Sparkle.
