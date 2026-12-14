@@ -36,7 +36,7 @@ While Folync is enabled you also get **Refresh Now**, **Use Local Portfolio…**
 - Checks are conditional (ETag), so an unchanged portfolio costs very little.
 - If Folync is offline, Stockbar **keeps the last valid snapshot visible** and shows the problem rather than a zero. Stale, dirty, rebuilding and unavailable states are all reported.
 - After repeated authorisation failures or rate limiting, Stockbar backs off instead of retrying every minute.
-- **Net deposits** (3.8.1) are read from Folync's portfolio history at launch and then at most every five minutes, whatever the supplemental switches below say. Total P&L is measured against them by default; **Refresh Now** reads them at once. See [Menu Bar](Menu-Bar#total-pl).
+- **Net deposits** (3.8.1) are read from Folync's portfolio history at launch and then at most every five minutes, whatever the supplemental switches below say. Total P&L is measured against them by default; **Refresh Now** reads them after a successful portfolio refresh. See [Menu Bar](Menu-Bar#total-pl).
 - **Portfolio charts** (3.8.2): the popover and the Overview draw the history saved from Folync's last answer at once, then normally check it with Folync. Since 3.9.0, returning to a range confirmed in the last minute can reuse that answer. If Folync doesn't answer, the saved chart stays up marked as a stale cache, and a range with nothing saved says **Couldn't reach Folync**. The log gets one line when a range starts failing, with the reason (such as `timeout` or `http-503`), and one when it answers again.
 - Under **Settings → Refresh**, the intervals apply to watchlist symbols and stored chart history while Folync is active; Folync holdings themselves update every minute.
 
@@ -71,6 +71,8 @@ Rules that keep your data honest:
 Under **Folync menu-bar visibility**, each Folync holding has a checkbox that decides whether it gets its own [menu bar item](Menu-Bar).
 
 ## Accessibility and the Keychain
+
+If Stockbar cannot read the Keychain, check access and try **Refresh Now** before replacing the token. If the token belongs to another server, check the address first. A missing token means you need to enter a token for this server.
 
 - With VoiceOver, Stockbar speaks the result of **Test Connection**, **Preview**, **Activate**, **Disable** and **Refresh Now**, and announces a connection problem **once** when it starts, not every minute.
 - After an update, macOS asks before a rebuilt app reads saved Keychain items. Until you answer, Folync shows **Waiting for Keychain access**. Choose **Always Allow**. See [Updates and Channels](Updates-and-Channels#keychain-prompt-after-an-update).

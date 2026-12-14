@@ -4,6 +4,8 @@ The main window holds everything except the menu bar items. Open it from the Doc
 
 ## The sidebar
 
+Opening a section clears its **New** badge, including when you use a keyboard shortcut. Stockbar remembers visits across restarts. Unvisited badges disappear 14 days after they first appear.
+
 Use the arrow keys to move through the floating sidebar. Hide or show it with **View → Hide Sidebar** (⌃⌘S).
 
 | Group | Screens |

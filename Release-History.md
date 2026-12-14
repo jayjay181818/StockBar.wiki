@@ -6,6 +6,10 @@ For how releases are made, see [Branches and Releases](Branches-and-Releases). F
 
 ## 3.x
 
+### Version 3.9.5 (2026-12-14) — Ribbon icon and clearer Folync messages
+
+Stockbar has a new Ribbon icon. Sidebar badges clear when you visit a section or after 14 days. Folync now distinguishes missing tokens, server mismatches and Keychain failures. Backup cleanup skips deletion when the retention date is invalid. [Release notes](https://github.com/jayjay181818/StockBar/releases/tag/v3.9.5)
+
 ### Version 3.9.4 (2026-12-09): Reminders, Glass effects and fixes
 
 A **Reminders** card on the Alerts page sends a notification for dates on the Calendar: the last weekday before a holding goes ex-dividend or reports earnings, and the day a dividend is paid, at 09:00, never with an amount; estimated dates are skipped. Price alerts and reminders now show while the Stockbar window is in front, and a click opens Alerts or Calendar. **Settings → Appearance → Glass effects** turns the see-through window off; in light mode the solid window is light grey. The release also fixes ways a backup restore, a ticker edit or a Trading 212 sync could lose holdings, and ways London and foreign-currency prices, totals, chart history, risk figures, price alerts and refresh messages could be wrong. [Release notes](https://github.com/jayjay181818/StockBar/releases/tag/v3.9.4)

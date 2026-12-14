@@ -10,7 +10,7 @@ Stockbar is a native macOS app that shows your portfolio total and individual st
 
 *Overview in Stockbar 3.9.1.*
 
-**This wiki describes Stockbar 3.9.4.**
+**This wiki describes Stockbar 3.9.5.**
 
 ## Who it is for
 
@@ -62,7 +62,14 @@ Stockbar is a native macOS app that shows your portfolio total and individual st
 | [Branches and Releases](Branches-and-Releases) | `testing`, `main`, `experimental`, how builds are made |
 | [Performance and Benchmarks](Performance-and-Benchmarks) | The benchmark scripts and the experimental log |
 
-## What is new in 3.9.4
+## What is new in 3.9.5
+
+- Look for the blue and cyan **Ribbon** S in the Dock and Finder.
+- **New** badges disappear on first visit or after 14 days. [Main Window](Main-Window#the-sidebar)
+- [Folync](Folync) explains whether a token is missing, belongs to another server or could not be read from the Keychain.
+- Automatic backup cleanup skips deletion if the retention date is invalid. [Release notes](https://github.com/jayjay181818/StockBar/releases/tag/v3.9.5)
+
+## What was new in 3.9.4
 
 - **Reminders.** A card on the Alerts page sends a notification the last weekday before a holding goes ex-dividend or reports earnings, and on the day a dividend is paid, at 09:00. All three switches are off until you turn them on. [Alerts](Alerts#reminders)
 - Price alerts and reminders are shown while the Stockbar window is in front, and a click opens Alerts or Calendar. [Alerts](Alerts#notifications)
