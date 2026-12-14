@@ -32,7 +32,7 @@ A symbol that fails is retried after 1, 2, 5 and then 10 minutes. After five con
 The price or history is not available yet, the symbol is invalid, or the provider is temporarily unavailable. Stockbar shows "—" instead of a price or zero.
 
 - **Risk or correlation says there is not enough data.** They are computed from stored history. Correlation needs at least 20 common trading days for two or more holdings; Risk needs at least 20 trading days of history in the chosen time range. Leave Stockbar running and history accumulates.
-- **Exchange rates look stale.** Rates from exchangerate-api.com are fetched at launch and then about once an hour (from Folync, every minute, if its **Exchange rates** switch is on). **Settings → General → Exchange Rates** shows when they were last obtained. If an update fails, Stockbar keeps using the last rates it obtained. Only if it has never obtained any, for example on a new Mac that has not been online, does it use rough built-in rates, and Holdings then says "Live exchange rates unavailable — converted values are approximate."
+- **Exchange rates look stale.** Open **Settings → General → Exchange Rates** and choose the refresh button. Check the message below the rates. **Never** means there is no successful update time for the rates in use. If a token belongs to another server, verify the address in **Settings → Connections → Folync** before entering a new token. When local fallback is off, missing Folync rates stay unavailable.
 
 ## macOS will not open Stockbar
 

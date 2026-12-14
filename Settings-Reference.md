@@ -21,10 +21,10 @@ The tab you last used is remembered. Defaults below are what Stockbar uses until
 
 | Item | What it shows or does |
 |---|---|
-| **Last Updated** | When rates were last obtained, or "Last update failed" with the time of the last success. A refresh button beside it fetches rates now. |
+| **Last Updated** | When the rates in use were obtained. Choose the refresh button to check again. The caption shows the check time and explains failures. |
 | **1 USD in …** rows | The rates behind converted totals, for GBP, EUR, JPY, your preferred currency and every currency you hold. |
 
-The caption says rates refresh at most every five minutes: that is the shortest gap between automatic fetches. In practice, rates from exchangerate-api.com are fetched at launch and then about once an hour, and with Folync's **Exchange rates** switch on they come from Folync and are checked every minute. A failed update keeps the previous time.
+Stockbar checks exchangerate-api.com at launch and then about once an hour. With Folync’s **Exchange rates** switch on, Stockbar checks Folync every minute.
 
 ### Updates
 
@@ -104,7 +104,7 @@ See [Menu Bar](Menu-Bar) for what each of these looks like.
 | Section | What it holds | Page |
 |---|---|---|
 | **API Keys** | **Financial Modeling Prep** and **Twelve Data** keys, with **Save & Test**, the eye button and **Remove** | [Market Data and Python](Market-Data-and-Python#api-keys) |
-| **Folync Portfolio Source** | HTTPS URL, client token, portfolio, **Test Connection**, **Preview**, **Activate Folync**, **Refresh Now**, supplemental data switches | [Folync](Folync) |
+| **Folync Portfolio Source** | HTTPS URL, client token, portfolio, **Test Connection**, **Preview**, **Save & Activate**, **Refresh Now**, supplemental data switches | [Folync](Folync) |
 | **Broker / Portfolio Provider** | **Enable Trading 212** (default off), environment (default **Demo / Paper**), account type and label, credentials, sync options, **Test Connection**, **Preview Import**, **Link Matched Holdings** | [Trading 212](Trading-212) |
 | **Fetch Priority** | Order in which historical data sources are tried. **Edit Order**, drag, **Done**. Default: Yahoo Finance (yfinance), Financial Modeling Prep, Twelve Data | [Market Data and Python](Market-Data-and-Python#priority-and-fallback) |
 

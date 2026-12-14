@@ -6,6 +6,10 @@ For how releases are made, see [Branches and Releases](Branches-and-Releases). F
 
 ## 3.x
 
+### Version 3.9.6 (2026-12-14) — Folync setup and exchange rates
+
+Stockbar distinguishes a tested connection from an active portfolio, shows when it checked exchange rates and explains failed refreshes. Settings descriptions wrap in narrow windows. [Release notes](https://github.com/jayjay181818/StockBar/releases/tag/v3.9.6)
+
 ### Version 3.9.5 (2026-12-14) — Ribbon icon and clearer Folync messages
 
 Stockbar has a new Ribbon icon. Sidebar badges clear when you visit a section or after 14 days. Folync now distinguishes missing tokens, server mismatches and Keychain failures. Backup cleanup skips deletion when the retention date is invalid. [Release notes](https://github.com/jayjay181818/StockBar/releases/tag/v3.9.5)

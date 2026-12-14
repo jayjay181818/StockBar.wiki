@@ -20,7 +20,11 @@ Setup is deliberate: you test, preview and then activate.
 2. Choose **Test Connection**. On success the **Portfolio** picker appears.
 3. Choose a portfolio, or all portfolios, in the **Portfolio** picker.
 4. Choose **Preview**. Stockbar loads the selected portfolio and shows its number of holdings, total value and freshness. **No local holdings are changed by a preview.**
-5. Choose **Activate Folync**. The button is enabled only after the selected portfolio has been previewed.
+5. Choose **Save & Activate**. The button is enabled only after the selected portfolio has been previewed.
+
+**Connection tested** means you can preview a portfolio. **Portfolio active** means Stockbar is using the saved Folync portfolio. **Portfolio inactive** means Folync is enabled but its portfolio is unavailable. **Off** means Folync is disabled.
+
+If you edit the server or token, test again. If you switch portfolios, preview the new selection. **Refresh Now** checks the saved connection and leaves your edits unsaved.
 
 Rules for the address:
 
@@ -74,7 +78,7 @@ Under **Folync menu-bar visibility**, each Folync holding has a checkbox that de
 
 If Stockbar cannot read the Keychain, check access and try **Refresh Now** before replacing the token. If the token belongs to another server, check the address first. A missing token means you need to enter a token for this server.
 
-- With VoiceOver, Stockbar speaks the result of **Test Connection**, **Preview**, **Activate**, **Disable** and **Refresh Now**, and announces a connection problem **once** when it starts, not every minute.
+- With VoiceOver, Stockbar speaks the result of **Test Connection**, **Preview**, **Save & Activate**, **Disable** and **Refresh Now**, and announces a connection problem **once** when it starts, not every minute.
 - After an update, macOS asks before a rebuilt app reads saved Keychain items. Until you answer, Folync shows **Waiting for Keychain access**. Choose **Always Allow**. See [Updates and Channels](Updates-and-Channels#keychain-prompt-after-an-update).
 
 See also [Portfolio and Holdings](Portfolio-and-Holdings#sources-that-coexist), [Troubleshooting](Troubleshooting) and [Privacy and Security](Privacy-and-Security).

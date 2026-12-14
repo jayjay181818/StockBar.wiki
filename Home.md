@@ -10,7 +10,7 @@ Stockbar is a native macOS app that shows your portfolio total and individual st
 
 *Overview in Stockbar 3.9.1.*
 
-**This wiki describes Stockbar 3.9.5.**
+**This wiki describes Stockbar 3.9.6.**
 
 ## Who it is for
 
@@ -62,7 +62,13 @@ Stockbar is a native macOS app that shows your portfolio total and individual st
 | [Branches and Releases](Branches-and-Releases) | `testing`, `main`, `experimental`, how builds are made |
 | [Performance and Benchmarks](Performance-and-Benchmarks) | The benchmark scripts and the experimental log |
 
-## What is new in 3.9.5
+## What is new in 3.9.6
+
+- [Folync](Folync) guides you through testing the connection, previewing a portfolio and saving it.
+- [Exchange Rates](Settings-Reference#exchange-rates) shows when Stockbar checked for updates and explains failures.
+- Settings descriptions wrap in narrow windows. [Release notes](https://github.com/jayjay181818/StockBar/releases/tag/v3.9.6)
+
+## What was new in 3.9.5
 
 - Look for the blue and cyan **Ribbon** S in the Dock and Finder.
 - **New** badges disappear on first visit or after 14 days. [Main Window](Main-Window#the-sidebar)
