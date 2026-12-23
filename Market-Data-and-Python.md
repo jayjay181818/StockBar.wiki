@@ -44,9 +44,9 @@ By default Stockbar uses its own environment at `~/Library/Application Support/S
 - **Any time**: **Settings → Advanced → Python** shows the **Interpreter** (and its version) and **Stockbar's Python environment**, with a **Set Up** button, which becomes **Rebuild** once it exists. Rebuilding is safe while Stockbar is running: the new environment is built beside the old one and switched in a single step.
 - **From a checkout**: `bash script/setup_python_env.sh`.
 
-Setup installs a current Python (the environment is Python 3.13; 3.10 is the minimum) and the pinned packages. It uses `uv`, or a Python 3.10 or later from Homebrew or python.org, when one is installed; otherwise it downloads a pinned `uv` release, checks its SHA-256 and keeps it in Stockbar's own folder. Packages are installed from a lock file with exact versions and checksums. An existing environment keeps the packages it was built with: when a release moves the lock file on (3.9.3 did), **Rebuild** installs the new versions.
+Setup installs a current Python (the environment is Python 3.13; 3.10 is the minimum) and the pinned packages. It uses `uv`, or a Python 3.10 or later from Homebrew or python.org, when one is installed; otherwise it downloads a pinned `uv` release, checks its SHA-256 and keeps it in Stockbar's own folder. If that download is interrupted, setup tries again, and says so if it still fails. Packages are installed from a lock file with exact versions and checksums. An existing environment keeps the packages it was built with: when a release moves the lock file on (3.9.3 did), **Rebuild** installs the new versions.
 
-The pins in 3.8.0: `yfinance` 1.8.0, `pandas` below 4 (until pandas 4 is released and can be tested), `requests` 2.34.2 and `urllib3` 2.8.0.
+The pins in 3.9.7: `yfinance` 1.8.0, `pandas` below 4 (until pandas 4 is released and can be tested), `requests` 2.34.2 and `urllib3` 2.8.1.
 
 ### The launch-time check
 

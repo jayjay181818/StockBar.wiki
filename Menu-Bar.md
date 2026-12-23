@@ -38,7 +38,7 @@ Select **Today**, **1 week** or **1 month** to see the total change and a chart 
 - No percentage is shown when net deposits are zero or negative.
 - The menu bar item, which shows the day's change, and the per-stock popovers are not affected.
 
-The **Today** chart values your current holdings across the last 24 hours using the stored price history and live samples. It skips timestamps with low coverage and requests missing history in the background when coverage is thin. When the day's change is known, a dotted line marks the portfolio at the close it is measured from, labelled **Last close**.
+The **Today** chart values your current holdings across the last 24 hours using the stored price history and live samples. It skips timestamps with low coverage and requests missing history in the background when coverage is thin. Gaps longer than 90 minutes stay blank. When the day's change is known, a dotted line marks the portfolio at the close it is measured from, labelled **Last close**.
 
 ### What "today" means
 
@@ -107,7 +107,7 @@ When **Color Coding** is on (**Settings → General**, default on), gains are gr
 
 Click a stock item for its popover:
 
-- A **price chart** with ranges **24h**, **1 Week** and **1 Month**. Hover to read the price at any point. A symbol with no stored history shows **No history yet** rather than a flat line.
+- A **price chart** with ranges **24h**, **1 Week** and **1 Month**. Hover over a recorded price to read its value and time. On **24h**, gaps longer than 90 minutes stay blank. With fewer than two prices, the popover explains why it cannot draw a line.
 - An optional **benchmark line**: the S&P 500 behind US listings, or the FTSE 100 behind London listings. Switch it off in **Settings → Menu Bar → Stock Popover → Compare with a benchmark** (default on).
 - **Market Value**, **Total P&L** and **Units**. For a local or Trading 212 holding, the 24h view's P&L is **1D P&L**, measured from the last close (see [What "today" means](#what-today-means)) rather than from the start of the chart. For a local holding, the pencil beside **Units** opens **Edit Units** (the current locale's decimal separator is accepted). A lock means the quantity comes from a linked source ([Trading 212](Trading-212) or [Folync](Folync)) and cannot be edited here.
 - If updates for the symbol have been paused after repeated failures, the popover says so and offers **Retry Now**. See [Market Data and Python](Market-Data-and-Python#when-a-symbol-keeps-failing).

@@ -10,7 +10,7 @@ Stockbar is a native macOS app that shows your portfolio total and individual st
 
 *Overview in Stockbar 3.9.1.*
 
-**This wiki describes Stockbar 3.9.6.**
+**This wiki describes Stockbar 3.9.7.**
 
 ## Who it is for
 
@@ -62,7 +62,15 @@ Stockbar is a native macOS app that shows your portfolio total and individual st
 | [Branches and Releases](Branches-and-Releases) | `testing`, `main`, `experimental`, how builds are made |
 | [Performance and Benchmarks](Performance-and-Benchmarks) | The benchmark scripts and the experimental log |
 
-## What is new in 3.9.6
+## What is new in 3.9.7
+
+- Updated Python packages include security fixes. If Stockbar says its packages are outdated, choose **Set Up Automatically**. [Market Data and Python](Market-Data-and-Python#the-launch-time-check)
+- Python setup retries interrupted downloads and reports failed ones correctly.
+- 24-hour charts leave gaps longer than 90 minutes blank. [Menu Bar](Menu-Bar#the-stock-popover)
+- [Folync](Folync#supplemental-market-data) stock charts can include Trading 212 position prices and overnight prices for US shares.
+- The download is about a fifth smaller. [Release notes](https://github.com/jayjay181818/StockBar/releases/tag/v3.9.7)
+
+## What was new in 3.9.6
 
 - [Folync](Folync) guides you through testing the connection, previewing a portfolio and saving it.
 - [Exchange Rates](Settings-Reference#exchange-rates) shows when Stockbar checked for updates and explains failures.

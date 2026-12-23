@@ -60,6 +60,8 @@ Folync can also supply market data. These switches are under **Supplemental mark
 | **Exchange rates** | Direct exchange-rate requests |
 | **Allow legacy local-provider fallback** | Lets one complete local series stand in when Folync cannot supply a series |
 
+On a compatible server, historical line charts can include Trading 212 position prices for listings without Yahoo intraday prices, and overnight prices for eligible US shares. These prices do not create candlesticks.
+
 Rules that keep your data honest:
 
 - **New connections** switch on only the categories Folync reports as supported and ready. Fallback starts off.

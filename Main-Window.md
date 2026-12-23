@@ -21,7 +21,7 @@ Use the arrow keys to move through the floating sidebar. Hide or show it with **
 A summary of the whole portfolio.
 
 - **Total value** in your preferred currency, with today's change and the change over the selected period.
-- A **portfolio value chart** with a range switch of **1D**, **1W**, **1M**, **3M**, **1Y** and **All**. Hover over the chart to read any point.
+- A **portfolio value chart** with a range switch of **1D**, **1W**, **1M**, **3M**, **1Y** and **All**. Hover over the chart to read a recorded price. On **1D**, gaps longer than 90 minutes stay blank.
 - A **Summary** with **Portfolio value**, **Unrealised P&L**, **Cost basis**, **Positions** and, when the source reports it, **Cash**. When total P&L is measured against net deposits (3.8.1, [Folync](Folync) only), it also shows **Total P&L** and **Net deposits**. See [Menu Bar](Menu-Bar#total-pl).
 - **Selected Position**: choose a holding to see its **Market value**, **Units**, **Price**, **Average cost**, **Today** and **Total P&L**. Total P&L is the unrealised gain or loss against average cost; sales and dividends are not included.
 - **Open Holdings** and **View data health** shortcuts.
